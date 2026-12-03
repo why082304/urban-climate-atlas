@@ -165,7 +165,7 @@
     viewer.scene.screenSpaceCameraController.inertiaTranslate=0.88;
     viewer.scene.screenSpaceCameraController.inertiaZoom=0.82;
     // 限制滚轮单次位移，避免全国视角下缩放跳跃过大。
-    viewer.scene.screenSpaceCameraController.maximumMovementRatio=0.08;
+    viewer.scene.screenSpaceCameraController.maximumMovementRatio=0.03;
     viewer.scene.screenSpaceCameraController.enableCollisionDetection=true;
 
     window.initBasemaps(viewer,CONFIG);
