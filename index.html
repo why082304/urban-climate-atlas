@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#07111d">
+  <title>中国城市气候数字地球</title>
+  <meta name="description" content="基于含地名核对状态的中文城市样本与重点城市精细样区数据的三维地球 WebGIS，支持地图故事与缺测过滤。">
+  <link rel="preconnect" href="https://cesium.com" crossorigin>
+  <link rel="preconnect" href="https://server.arcgisonline.com" crossorigin>
+  <link rel="stylesheet" href="https://cesium.com/downloads/cesiumjs/releases/1.125/Build/Cesium/Widgets/widgets.css">
+  <link rel="stylesheet" href="style.css">
+  <script>window.CESIUM_BASE_URL='https://cesium.com/downloads/cesiumjs/releases/1.125/Build/Cesium/';</script>
+  <script src="https://cesium.com/downloads/cesiumjs/releases/1.125/Build/Cesium/Cesium.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <div class="brand-lockup">
+      <div><div class="brand-title">热浪之下，城市如何纳凉？</div><div class="brand-sub">中国城市热环境与清凉资源的空间公平性</div></div>
+    </div>
+    <nav class="top-nav" aria-label="场景导航">
+      <button class="nav-chip active" id="globeMode"><span class="nav-dot"></span>数字地球</button>
+      <button class="nav-chip" id="chinaMode">中国态势</button>
+      <button class="nav-chip" id="cityMode">城市样区</button>
+    </nav>
+    <div class="top-actions">
+      <span id="systemStatus" hidden></span>
+      <button class="focus-btn" id="focusBtn" title="展开详情面板" aria-label="展开详情面板" aria-pressed="false">展开详情</button>
+      <button class="icon-btn" id="methodsBtn" title="数据与方法">ⓘ</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <aside class="left-rail glass-panel">
+      <div class="rail-head"><span class="eyebrow">01 / 探索</span></div>
+      <section class="story-section">
+        <div class="section-title"><span>探索路径</span><small>地图故事</small></div>
+        <label class="field-label chapter-picker-label" for="chapterSelect">选择主题</label>
+        <div class="select-wrap chapter-picker"><select id="chapterSelect"><option value="0">热环境全景</option><option value="1">城市群差异</option><option value="2">人口热暴露</option><option value="3">绿色空间</option><option value="4">适应优先区</option></select><span>⌄</span></div>
+        <div class="chapter-list" id="chapters">
+          <button class="chapter active" data-chapter="0"><span class="chapter-no">01</span><span class="chapter-copy"><b>热环境全景</b><small>夏季地表热</small></span><span class="chapter-arrow">↗</span></button>
+          <button class="chapter" data-chapter="1"><span class="chapter-no">02</span><span class="chapter-copy"><b>城市群差异</b><small>城市群比较</small></span><span class="chapter-arrow">↗</span></button>
+          <button class="chapter" data-chapter="2"><span class="chapter-no">03</span><span class="chapter-copy"><b>人口热暴露</b><small>人口与高温</small></span><span class="chapter-arrow">↗</span></button>
+          <button class="chapter" data-chapter="3"><span class="chapter-no">04</span><span class="chapter-copy"><b>绿色空间</b><small>清凉资源</small></span><span class="chapter-arrow">↗</span></button>
+          <button class="chapter" data-chapter="4"><span class="chapter-no">05</span><span class="chapter-copy"><b>适应优先区</b><small>优先改善区域</small></span><span class="chapter-arrow">↗</span></button>
+        </div>
+        <article class="story-narrative" aria-live="polite">
+          <div class="story-progress"><i id="storyProgress"></i></div>
+          <div class="story-kicker"><span>本章解读</span><b id="storyChapterNo">01 / 05</b></div>
+          <h3 id="storyTitle">夏季地表有多热？</h3>
+          <p id="storyText">从城市中心的夏季地表温度出发，识别全国城市热环境的空间差异。</p>
+          <label class="field-label topic-metric-label" for="topicMetricSelect">本章指标</label>
+          <div class="select-wrap topic-metric"><select id="topicMetricSelect"><option value="priority">综合优先关注指数</option><option value="temp">夏季地表温度</option><option value="span">城市内部温差</option><option value="weighted">人口加权地表温度</option><option value="hot">高温暴露人口</option><option value="share">高温暴露人口占比</option><option value="density">城市人口密度</option><option value="green">林灌草覆盖率</option><option value="per">人均林灌草面积</option></select><span>⌄</span></div>
+          <div class="topic-legend"><div><span>颜色图例</span><b id="topicLegendMetric">地表温度</b></div><i id="topicLegendRamp"></i><p><span id="topicLegendMin">低</span><span id="topicLegendMax">高</span></p></div>
+          <div class="story-highlight"><small id="storyStatLabel">当前样本</small><strong id="storyStatValue">等待数据</strong><span id="storyStatNote">—</span></div>
+          <div class="story-actions"><button id="storyNext" type="button">继续下一章 →</button><button id="storyAuto" type="button">自动讲述</button></div>
+        </article>
+      </section>
+
+      <section class="rail-section data-layer-section">
+        <div class="section-title"><span>数据图层</span><small>指标选择</small></div>
+        <label class="field-label" for="metricSelect">三维表达指标</label>
+        <div class="select-wrap"><select id="metricSelect">
+          <option value="priority">综合优先关注指数</option><option value="temp">夏季地表温度</option><option value="span">城市内部温差</option><option value="weighted">人口加权地表温度</option><option value="hot">高温暴露人口</option><option value="share">高温暴露人口占比</option><option value="density">城市人口密度</option><option value="green">林灌草覆盖率</option><option value="per">人均林灌草面积</option>
+        </select><span>⌄</span></div>
+        <div id="weightWrap" class="weight-wrap" hidden><label class="field-label" for="weightSelect">综合指数权重</label><div class="select-wrap"><select id="weightSelect"><option value="0">默认 · 40 / 35 / 25</option><option value="1">等权 · 33 / 33 / 33</option><option value="2">绿色优先 · 25 / 25 / 50</option></select><span>⌄</span></div></div>
+        <div class="legend-block"><div class="legend-head"><span>指标图例</span><b id="legendMetric">综合优先关注指数</b></div><div class="legend-ramp" id="legendRamp"></div><div class="legend-range"><span id="legendMin">低</span><span id="legendMax">高</span></div></div>
+        <div class="encoding-note"><span class="encoding-icon">●</span><span id="encodingText">颜色表示当前指标等级；缺测样本不参与排名。</span></div>
+      </section>
+
+      <section class="rail-section filter-section">
+        <div class="section-title"><span>空间筛选</span><small>范围选择</small></div>
+        <label class="field-label" for="citySearch">空间搜索</label>
+        <div class="city-search"><input id="citySearch" type="search" placeholder="输入城市、城市群或样区" autocomplete="off" enterkeyhint="search"><button id="clearCitySearch" type="button" aria-label="清除搜索">×</button></div>
+        <div id="citySearchResults" class="city-search-results" role="listbox" aria-label="城市搜索结果"></div>
+        <label class="field-label" for="regionSelect">城市群</label>
+        <div class="select-wrap"><select id="regionSelect"><option value="">全国城市</option><option>京津冀</option><option>长三角</option><option>粤港澳</option><option>成渝</option><option>长江中游</option><option>中原</option><option>山东半岛</option></select><span>⌄</span></div>
+        <label class="field-label" for="siteSelect">重点城市样区</label>
+        <div class="select-wrap"><select id="siteSelect"><option value="">选择城市样区</option></select><span>⌄</span></div>
+        <div class="switch-row"><span>显示全部中文地名样本</span><label class="switch"><input id="showAll" type="checkbox" checked><i></i></label></div>
+        <div class="switch-row"><span>重点样区光环</span><label class="switch"><input id="showFocus" type="checkbox" checked><i></i></label></div>
+      </section>
+      <div class="rail-foot"><span class="pulse-dot"></span><span id="renderCount">正在准备城市数据…</span></div>
+    </aside>
+
+    <section class="globe-column">
+      <div class="scene-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span><span id="viewKicker">全国城市气候</span></div><h1 id="mapTitle">热浪之下，城市如何纳凉？</h1><p id="mapSubtitle">从地表温度、人口暴露与绿色空间出发，读懂城市里的热与凉。</p></div>
+      </div>
+
+      <div class="globe-shell" id="globeShell">
+        <div id="globe" aria-label="可旋转、缩放和探索的三维数字地球"></div>
+        <div class="globe-topline"><span class="map-index">03 / 全国地图</span><span id="sceneModeLabel" hidden></span><span class="map-readout"><label class="live-map-toggle"><input id="liveHeatCheck" type="checkbox" checked><i></i><span>实时温度</span></label><span class="scene-coords" id="cameraReadout">105.00°E&nbsp;&nbsp;32.00°N</span></span></div>
+        <div class="globe-controls"><button id="resetView" title="回到中国视角">◎ <span>回到中国</span></button><button id="zoomOut" title="缩小">−</button><button id="zoomIn" title="放大">＋</button><button id="fullscreenBtn" title="全屏">⛶</button></div>
+        <div class="globe-caption"><span class="caption-line"></span><span id="globeCaption">中国城市热环境观测</span></div>
+        <div class="globe-crosshair"><i></i><b></b></div>
+        <div class="globe-loading" id="loading"><div class="loading-orbit"><i></i><b></b></div><strong>正在接入数字地球</strong><small>加载全球影像底图与城市空间数据…</small></div>
+        <div class="map-tip" id="mapTip" hidden></div>
+        <div class="globe-hint">拖动旋转地球 <i></i> 滚轮缩放 <i></i> 移入查看城市</div>
+        <div class="globe-credit">底图来源随选择更新 · 数据与年份见“方法与数据”</div>
+      </div>
+
+      <div class="bottom-dock glass-panel">
+        <div class="time-top"><div class="time-title"><span class="eyebrow">02 / 时间变化</span><b id="yearLabel">2025 夏季</b></div><div class="time-mode"><button id="dayBtn" class="selected">☀ 白天</button><button id="nightBtn">☾ 夜间</button></div></div>
+        <div class="time-slider-row"><button id="playBtn" class="play-btn" title="播放年份">▶</button><div class="slider-wrap"><input id="yearSlider" type="range" min="2000" max="2025" step="5" value="2025"><div class="year-marks"><span>2000</span><span>2010</span><span>2020</span><span>2025</span></div></div><button id="stepBtn" class="step-btn" title="下一年">↗</button></div>
+        <div class="time-foot"><span id="timeDescription">夏季昼间地表温度</span><span>数据时间：2023—2025</span></div>
+      </div>
+      <div class="local-dock glass-panel" id="localToolbar" hidden><div><span class="eyebrow">城市样区</span><b id="localCityName">城市样区</b></div><label>网格指标<select id="localMetricSelect"><option value="temp">地表温度</option><option value="pop">网格人口</option><option value="green">林灌草覆盖</option><option value="water">水体覆盖</option><option value="distance">最近公园距离</option><option value="hot">高温暴露人口</option><option value="priority">高温且少绿网格</option></select></label><span class="local-note" id="localDataCount">只绘制当前指标有值的网格</span><button id="backNational" class="back-btn">← 返回地球</button></div>
+    </section>
+
+    <aside class="right-rail">
+      <section class="inspector glass-panel">
+        <div class="panel-overline"><span>03 / FEATURE INSPECTOR</span><i></i></div>
+        <div class="inspector-title"><div><small>当前探索对象</small><h2 id="selectedName">选择一个城市</h2></div><span class="inspect-symbol">⌖</span></div>
+        <p class="inspector-meta" id="selectedMeta">将光标移至地球上的城市光柱，或从排行榜选择城市。</p>
+        <div class="hero-value"><div><span id="selectedMetricName">综合优先关注指数</span><small id="selectedUnit">当前指标 · 分</small></div><strong id="selectedValue">—</strong></div>
+        <div class="detail-grid" id="detailGrid"><div><span>人口加权温度</span><b>—</b></div><div><span>高温暴露占比</span><b>—</b></div><div><span>城市内部温差</span><b>—</b></div><div><span>人均林灌草</span><b>—</b></div></div>
+        <div class="selected-actions"><button id="enterCityBtn" class="primary-btn" disabled>进入精细样区 <span>↗</span></button><button id="clearSelection" class="clear-btn">清除</button></div>
+        <div id="cellDetails" class="cell-details" hidden></div>
+      </section>
+
+      <section class="ranking glass-panel">
+        <div class="panel-overline"><span>04 / 城市排名</span><button id="sortToggle">降序 ↓</button></div>
+        <div class="ranking-head"><div><small>指标排名</small><h3 id="rankingTitle">综合优先关注 TOP 8</h3></div><span class="ranking-count">前八名</span></div>
+        <div id="rankingList" class="ranking-list"></div>
+        <div class="ranking-foot"><span>点击城市定位地球</span><span id="rankUnit">分</span></div>
+      </section>
+
+      <section class="groups glass-panel">
+        <div class="panel-overline"><span>05 / 区域概览</span><span>区域样本均值</span></div>
+        <div id="groupList" class="group-list"></div>
+        <small class="group-note">城市群均值为现有代表城市中心的等权平均，不代表城市群全域统计。</small>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="footer"><span>城市热环境图谱 <i>·</i> MODERN CARTOGRAPHY STUDIO</span><span>标准地图原件及数据口径见说明</span><button id="footerMethods">数据与方法 ↗</button></footer>
+
+  <dialog id="methodsDialog" class="methods-dialog"><div class="dialog-head"><div><span class="eyebrow">数据说明</span><h2>数据来源与分析口径</h2></div><button id="closeMethods" class="icon-btn">×</button></div><div class="dialog-body">
+    <h3>数字地球底图</h3><p>数字地球使用 Esri World Imagery 卫星影像作为全球底图。该影像本身不含拼音/英文地名注记，项目叠加中文地名及明确标注的附近地点描述。影像用于全球空间定位和视觉浏览，不替代中国标准地图。原项目中的标准地图原件保留在 data/china.jpg，审图号及专题数据限制请以原始 DATA.md 为准。</p>
+    <h3>地名显示与缺测处理</h3><p>全部城市中心使用中文显示名称。原名、中文别名和坐标交叉匹配的结果记录在地名核对表中；暂未核实原名的记录明确标为“附近城市中心”。当前年份、昼夜和指标没有有效值的城市不绘制符号；精细样区只绘制当前网格指标有值的网格。</p>
+    <h3>城市统计与指标</h3><p>全国城市中心位置、统计指标及15个精细样区来自上传项目的数据文件。城市统计序列包含2023、2024、2025年昼间和夜间指标。综合优先关注指数根据城市内部温差、高温暴露人口占比和反向人均林灌草面积计算百分位秩，支持默认、等权和绿色优先权重。</p>
+    <h3>重点城市精细样区</h3><p>15个城市样区提供约1 km网格。网格数据顺序来自原项目；由于原数据没有提供每个网格独立经纬度，本版本按样区中心与规则网格间距进行近似定位示意，不能用于精确导航或距离测量。公园距离为最近公园面的直线距离，不等于真实步行时间。</p>
+    <h3>数据局限</h3><p>地表温度不等同于近地面气温或人体热风险。全国统计和城市精细网格是不同空间尺度的数据。个别城市、年份和昼夜指标存在缺测，界面按缺测处理，不使用模拟值填充。完整来源、质量控制、阈值和处理步骤请阅读 DATA.md。</p>
+    <p class="dialog-links"><a href="DATA.md" target="_blank" rel="noopener">打开完整数据说明 ↗</a><a href="data/china.jpg" target="_blank" rel="noopener">查看标准地图原件 ↗</a></p>
+  </div></dialog>
+
+  <script src="data/centres.js"></script>
+  <script src="data/historical-temperature.js"></script>
+  <script src="data/windows.js"></script>
+  <script src="data/localmaps.js"></script>
+  <script src="data/parks.js"></script>
+  <script>window.WEBGIS_DATA={CENTRES,WINDOWS,LOCALMAPS,PARKS};</script>
+  <script src="site-config.js"></script>
+  <script src="basemaps.js"></script>
+  <script src="map-layout.js"></script>
+  <script src="globe.js"></script>
+</body>
+</html>
+
+
+
+

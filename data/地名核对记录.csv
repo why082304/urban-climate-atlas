@@ -1,0 +1,967 @@
+﻿id,original,name,longitude,latitude,method,reference_name,distance_km,source
+11079,Zhuhai [Macau],华前村附近城市中心（广东）,113.5684,22.2918,附近地名描述，原名待核实,华前村,1.24,https://www.geonames.org/12455278/
+10715,Huaiyin District,淮阴区（江苏省·淮安市）,119.0664,33.5806,中文行政地名与原名、邻近坐标交叉匹配,淮阴区,6.81,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11593,Xiamen City,厦门市（福建省）,118.1324,24.4897,中文行政地名与原名、邻近坐标交叉匹配,厦门市,3.67,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9921,Jilin City,吉林市（吉林省）,126.5556,43.8544,中文行政地名与原名、邻近坐标交叉匹配,吉林市,1.2,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9251,Binhai New Area,滨海新区（天津市）,117.6826,38.9927,中文行政地名与原名、邻近坐标交叉匹配,滨海新区,3.54,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10695,Xiuying District,秀英区（海南省·海口市）,110.3216,20.0076,中文行政地名与原名、邻近坐标交叉匹配,秀英区,2.31,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8945,Honghuagang,红花岗区（贵州省·遵义市）,106.9244,27.6748,中文行政地名与原名、邻近坐标交叉匹配,红花岗区,3.55,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10403,Tianjia‘an,田家庵区（安徽省·淮南市）,116.9403,32.616,中文行政地名与原名、邻近坐标交叉匹配,田家庵区,8.82,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7943,Shunqing,顺庆区（四川省·南充市）,106.0862,30.8184,中文行政地名与原名、邻近坐标交叉匹配,顺庆区,2.09,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9981,Tengzhou,滕州市（山东省·枣庄市）,117.1449,35.0722,中文行政地名与原名、邻近坐标交叉匹配,滕州市,5.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10543,Haizhou District,海州区（江苏省·连云港市）,119.1865,34.6189,中文行政地名与原名、邻近坐标交叉匹配,海州区,4.87,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9633,Yingkou,盈口乡（湖南省·怀化市·鹤城区）,109.9592,27.5562,中文行政地名与原名、邻近坐标交叉匹配,盈口乡,1.55,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10937,Huadu,茶元附近城市中心（广东·广州）,113.2085,23.3932,附近地名描述，原名待核实,茶元,1.1,https://www.geonames.org/7504458/
+11507,Chenghai,澄海区（广东省·汕头市）,116.7769,23.5018,中文行政地名与原名、邻近坐标交叉匹配,澄海区,3.59,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10353,Fushan,福山区（山东省·烟台市）,121.2875,37.5478,中文行政地名与原名、邻近坐标交叉匹配,福山区,5.04,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7929,Bazhong City,巴中市（四川省）,106.7852,31.8661,中文行政地名与原名、邻近坐标交叉匹配,巴中市,3.26,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11251,Changshu,常熟市（江苏省·苏州市）,120.777,31.6597,中文行政地名与原名、邻近坐标交叉匹配,常熟市,1.66,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10169,Anqiu,安丘市（山东省·潍坊市）,119.2096,36.4424,中文行政地名与原名、邻近坐标交叉匹配,安丘市,4.83,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10027,Yiyang,益阳市（湖南省）,112.3438,28.5826,中文行政地名与原名、邻近坐标交叉匹配,益阳市,3.08,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10283,Zucheng,诸城附近城市中心（山东·诸城）,119.4004,36.0081,附近地名描述，原名待核实,诸城,0.18,https://www.geonames.org/1783987/
+10305,Yitang,议堂镇（江苏省·徐州市·邳州市）,117.9311,34.3317,中文行政地名与原名、邻近坐标交叉匹配,议堂镇,7.86,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10463,Liling,醴陵市（湖南省·株洲市）,113.4995,27.6621,中文行政地名与原名、邻近坐标交叉匹配,醴陵市,1.16,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10281,Gaomi,高密市（山东省·潍坊市）,119.7682,36.4117,中文行政地名与原名、邻近坐标交叉匹配,高密市,2.58,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11207,Huiyang,惠阳区（广东省·惠州市）,114.4288,22.7753,中文行政地名与原名、邻近坐标交叉匹配,惠阳区,4.16,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10753,Huai'an District,淮安区（江苏省·淮安市）,119.1427,33.5329,中文行政地名与原名、邻近坐标交叉匹配,淮安区,2.69,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10483,Huangdao District,黄岛区（山东省·青岛市）,120.2001,35.9993,中文行政地名与原名、邻近坐标交叉匹配,黄岛区,3.68,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6214,Yulin,榆林市（陕西省）,109.7562,38.229,中文行政地名与原名、邻近坐标交叉匹配,榆林市,7.0,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8741,Huiminxiang,梓桐附近城市中心（重庆·重庆市）,107.2016,29.6214,附近地名描述，原名待核实,梓桐,0.69,https://www.geonames.org/8416453/
+10053,Hanchuan,汉川市（湖北省·孝感市）,113.8327,30.647,中文行政地名与原名、邻近坐标交叉匹配,汉川市,2.53,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9295,Gulin,古林街道（天津市·滨海新区）,117.4551,38.8237,中文行政地名与原名、邻近坐标交叉匹配,古林街道,6.06,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10361,Jiaozhou,胶州市（山东省·青岛市）,120.0278,36.3019,中文行政地名与原名、邻近坐标交叉匹配,胶州市,3.66,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10571,Danzhou City,儋州市（海南省）,109.5693,19.5192,中文行政地名与原名、邻近坐标交叉匹配,儋州市,2.1,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+1652,Chiayi,嘉义市（台湾省·西区）,120.4517,23.4851,原名与附近中文别名匹配,嘉义市,0.72,https://www.geonames.org/1678836/
+10995,Nankang,南康区（江西省·赣州市）,114.7722,25.7076,中文行政地名与原名、邻近坐标交叉匹配,南康区,4.51,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10415,Liuyang,浏阳市（湖南省·长沙市）,113.6286,28.1411,中文行政地名与原名、邻近坐标交叉匹配,浏阳市,3.79,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6769,Emeishan,峨眉山市（四川省·乐山市）,103.5236,29.5872,中文行政地名与原名、邻近坐标交叉匹配,峨眉山市,3.8,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7775,Xingping,兴平市（陕西省·咸阳市）,108.4599,34.2969,中文行政地名与原名、邻近坐标交叉匹配,兴平市,3.49,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+349,Zhanghua City,彰化市（台湾省·彰化市）,120.5034,24.0707,原名与附近中文别名匹配,彰化市,3.88,https://www.geonames.org/1679133/
+8843,Ranghulu,让胡路区（黑龙江省·大庆市）,124.8729,46.5962,中文行政地名与原名、邻近坐标交叉匹配,让胡路区,6.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10267,Yuhu,雨湖区（湖南省·湘潭市）,112.9129,27.9036,中文行政地名与原名、邻近坐标交叉匹配,雨湖区,4.57,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11615,Beilun District,北仑区（浙江省·宁波市）,121.8305,29.9073,中文行政地名与原名、邻近坐标交叉匹配,北仑区,1.96,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10979,Xinghua,兴化市（江苏省·泰州市）,119.8364,32.927,中文行政地名与原名、邻近坐标交叉匹配,兴化市,2.22,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+894,Yining/Qulja,解放路附近城市中心（新疆·伊犁）,81.3041,43.9367,附近地名描述，原名待核实,解放路,1.5,https://www.geonames.org/13606608/
+11229,Huidong,惠东县（广东省·惠州市）,114.7154,22.9923,中文行政地名与原名、邻近坐标交叉匹配,惠东县,1.13,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11648,Huangyan District,黄岩区（浙江省·台州市）,121.2321,28.6421,中文行政地名与原名、邻近坐标交叉匹配,黄岩区,3.85,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9109,Yanshi District,偃师市（河南省·洛阳市）,112.7563,34.6973,中文行政地名与原名、邻近坐标交叉匹配,偃师市,5.47,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9873,Tianmen,天门市（湖北省·省直辖县级行政区划）,113.138,30.6556,中文行政地名与原名、邻近坐标交叉匹配,天门市,3.64,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6829,Longquanyi,龙泉驿区（四川省·成都市）,104.2083,30.5529,中文行政地名与原名、邻近坐标交叉匹配,龙泉驿区,7.08,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11105,Liyang,溧阳市（江苏省·常州市）,119.4827,31.419,中文行政地名与原名、邻近坐标交叉匹配,溧阳市,0.9,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11387,Jiashan,嘉善县（浙江省·嘉兴市）,120.9348,30.857,中文行政地名与原名、邻近坐标交叉匹配,嘉善县,2.22,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7101,Jianyang,简阳市（四川省·成都市）,104.538,30.4074,中文行政地名与原名、邻近坐标交叉匹配,简阳市,1.86,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11137,Ningguo,宁国市（安徽省·宣城市）,118.9748,30.6256,中文行政地名与原名、邻近坐标交叉匹配,宁国市,2.08,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10903,Enping,恩平市（广东省·江门市）,112.319,22.2001,中文行政地名与原名、邻近坐标交叉匹配,恩平市,1.46,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9069,Wuqing,武清区（天津市）,117.0926,39.34,中文行政地名与原名、邻近坐标交叉匹配,武清区,6.62,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11487,Yongkang,永康市（浙江省·金华市）,120.0588,28.9228,中文行政地名与原名、邻近坐标交叉匹配,永康市,3.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+2387,Changji/Sanji,延安北路附近城市中心（新疆·昌吉）,87.3057,44.0008,附近地名描述，原名待核实,延安北路,0.79,https://www.geonames.org/1529569/
+11599,Xianyou,仙游县（福建省·莆田市）,118.6412,25.388,中文行政地名与原名、邻近坐标交叉匹配,仙游县,6.15,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10785,Gao'an,高安市（江西省·宜春市）,115.3683,28.4424,中文行政地名与原名、邻近坐标交叉匹配,高安市,0.51,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11585,Tong'an,同安区（福建省·厦门市）,118.133,24.7077,中文行政地名与原名、邻近坐标交叉匹配,同安区,3.51,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11321,Haifeng,海丰县（广东省·汕尾市）,115.3538,22.9881,中文行政地名与原名、邻近坐标交叉匹配,海丰县,3.02,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9971,Shouguang,寿光市（山东省·潍坊市）,118.7372,36.8777,中文行政地名与原名、邻近坐标交叉匹配,寿光市,5.64,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9051,Bo'ai,博爱县（河南省·焦作市）,112.9666,35.1857,中文行政地名与原名、邻近坐标交叉匹配,博爱县,9.49,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11165,Shenglicun,长福岭附近城市中心（广东·惠州）,114.3409,23.009,附近地名描述，原名待核实,长福岭,0.82,https://www.geonames.org/11022360/
+9959,Qingzhou,青州市（山东省·潍坊市）,118.487,36.7017,中文行政地名与原名、邻近坐标交叉匹配,青州市,1.26,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10051,Yongcheng,永城市（河南省·商丘市）,116.417,33.9493,中文行政地名与原名、邻近坐标交叉匹配,永城市,3.91,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9301,Chengtougu,宁车沽附近城市中心（天津·天津市）,117.7376,39.1351,附近地名描述，原名待核实,宁车沽,7.0,https://www.geonames.org/1799393/
+9877,Liaoyuan,辽源市（吉林省）,125.1243,42.9237,中文行政地名与原名、邻近坐标交叉匹配,辽源市,3.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10949,Kaiping,开平市（广东省·江门市）,112.6836,22.3751,中文行政地名与原名、邻近坐标交叉匹配,开平市,2.3,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11642,Hui'an,惠安县（福建省·泉州市）,118.81,25.0267,中文行政地名与原名、邻近坐标交叉匹配,惠安县,1.32,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10493,Pukou,浦口镇（湖南省·株洲市·醴陵市）,113.6625,27.7976,中文行政地名与原名、邻近坐标交叉匹配,浦口镇,3.34,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10069,Wafangdian,瓦房店市（辽宁省·大连市）,121.9995,39.6255,中文行政地名与原名、邻近坐标交叉匹配,瓦房店市,1.43,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9055,Baochi,东魏各庄村附近城市中心（河北）,117.2903,39.7327,附近地名描述，原名待核实,东魏各庄村,10.25,https://www.geonames.org/12537669/
+11057,Danyang City,丹阳市（江苏省·镇江市）,119.5818,32.0168,中文行政地名与原名、邻近坐标交叉匹配,丹阳市,2.9,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8133,Longchang,隆昌市（四川省·内江市）,105.3139,29.3187,中文行政地名与原名、邻近坐标交叉匹配,隆昌市,3.51,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9859,Linzi,临淄区（山东省·淄博市）,118.274,36.7897,中文行政地名与原名、邻近坐标交叉匹配,临淄区,6.0,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11373,Lufeng,陆丰市（广东省·汕尾市）,115.6498,22.9422,中文行政地名与原名、邻近坐标交叉匹配,陆丰市,2.25,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9725,Zhangqiu,章丘区（山东省·济南市）,117.526,36.6841,中文行政地名与原名、邻近坐标交叉匹配,章丘区,0.61,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9227,Dengfeng,登封市（河南省·郑州市）,113.0188,34.4622,中文行政地名与原名、邻近坐标交叉匹配,登封市,3.46,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11181,Fanling,吴屋村附近城市中心（香港特别行政区）,114.1275,22.496,附近地名描述，原名待核实,吴屋村,0.09,https://www.geonames.org/1819220/
+11644,Cangnan,苍南县（浙江省·温州市）,120.4085,27.5097,中文行政地名与原名、邻近坐标交叉匹配,苍南县,2.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11485,Shangyu District,上虞区（浙江省·绍兴市）,120.8473,30.0055,中文行政地名与原名、邻近坐标交叉匹配,上虞区,4.49,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11519,Raoping,饶平县（广东省·潮州市）,116.9633,23.6774,中文行政地名与原名、邻近坐标交叉匹配,饶平县,4.86,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10921,Gaoming,高明区（广东省·佛山市）,112.8574,22.8921,中文行政地名与原名、邻近坐标交叉匹配,高明区,4.59,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+1444,Aksu,红桥附近城市中心（新疆·阿克苏）,80.2516,41.1677,附近地名描述，原名待核实,红桥,0.65,https://www.geonames.org/13654439/
+6394,Wenjiang,温江区（四川省·成都市）,103.8426,30.6856,中文行政地名与原名、邻近坐标交叉匹配,温江区,2.03,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11531,Shengzhou,嵊州市（浙江省·绍兴市）,120.8446,29.5958,中文行政地名与原名、邻近坐标交叉匹配,嵊州市,3.24,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+1026,Yuanlin City,员林市（台湾省·员林市）,120.5584,23.9201,原名与附近中文别名匹配,员林市,4.18,https://www.geonames.org/1665439/
+11625,Ninghai County,宁海县（浙江省·宁波市）,121.4311,29.3315,中文行政地名与原名、邻近坐标交叉匹配,宁海县,4.17,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9919,Bayuquan,鲅鱼圈区（辽宁省·营口市）,122.1089,40.2874,中文行政地名与原名、邻近坐标交叉匹配,鲅鱼圈区,6.32,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11481,Huilai,惠来县（广东省·揭阳市）,116.3033,23.0257,中文行政地名与原名、邻近坐标交叉匹配,惠来县,1.56,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9355,Linqing,临清市（山东省·聊城市）,115.7267,36.8513,中文行政地名与原名、邻近坐标交叉匹配,临清市,1.56,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11245,Yangkou,洋口镇（江西省·上饶市·广丰区）,118.1795,28.4297,中文行政地名与原名、邻近坐标交叉匹配,洋口镇,7.56,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9995,Linqu,临朐县（山东省·潍坊市）,118.5443,36.5171,中文行政地名与原名、邻近坐标交叉匹配,临朐县,0.51,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11227,Changxing,长兴县（浙江省·湖州市）,119.9091,31.0113,中文行政地名与原名、邻近坐标交叉匹配,长兴县,2.5,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10003,Xiantao,仙桃市（湖北省·省直辖县级行政区划）,113.4506,30.3774,中文行政地名与原名、邻近坐标交叉匹配,仙桃市,4.87,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9291,Xinmi,新密市（河南省·郑州市）,113.3628,34.5231,中文行政地名与原名、邻近坐标交叉匹配,新密市,4.06,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6424,Shenmu,神木市（陕西省·榆林市）,110.4875,38.8415,中文行政地名与原名、邻近坐标交叉匹配,神木市,1.74,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10381,Laiyang,莱阳市（山东省·烟台市）,120.7067,36.9745,中文行政地名与原名、邻近坐标交叉匹配,莱阳市,1.53,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11353,Lanxi,兰溪市（浙江省·金华市）,119.4396,29.2292,中文行政地名与原名、邻近坐标交叉匹配,兰溪市,3.12,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9133,Guxian,顾县镇（河南省·洛阳市·偃师市）,112.8767,34.6799,中文行政地名与原名、邻近坐标交叉匹配,顾县镇,8.22,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11655,Changle,长乐区（福建省·福州市）,119.4745,25.9854,中文行政地名与原名、邻近坐标交叉匹配,长乐区,5.78,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11417,Pinghu,平湖市（浙江省·嘉兴市）,121.0008,30.7241,中文行政地名与原名、邻近坐标交叉匹配,平湖市,5.1,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9591,Jinchengjiang,金城江街道（广西壮族自治区·河池市·金城江区）,108.0644,24.6993,中文行政地名与原名、邻近坐标交叉匹配,金城江街道,0.1,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11091,Jincheng Town,金城镇（江苏省·常州市·金坛区）,119.5891,31.7457,中文行政地名与原名、邻近坐标交叉匹配,金城镇,2.69,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11635,Dinghai District,定海区（浙江省·舟山市）,122.0984,30.0226,中文行政地名与原名、邻近坐标交叉匹配,定海区,1.5,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10697,Luoding,罗定市（广东省·云浮市）,111.5751,22.7753,中文行政地名与原名、邻近坐标交叉匹配,罗定市,0.18,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10857,Zhangshu,樟树市（江西省·宜春市）,115.5181,28.0393,中文行政地名与原名、邻近坐标交叉匹配,樟树市,4.22,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8371,Jiaocheng,交城县（山西省·吕梁市）,112.2857,37.5831,中文行政地名与原名、邻近坐标交叉匹配,交城县,11.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10399,Suining,睢宁县（江苏省·徐州市）,117.9537,33.9059,中文行政地名与原名、邻近坐标交叉匹配,睢宁县,1.55,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10833,Baoying,宝应县（江苏省·扬州市）,119.3076,33.2557,中文行政地名与原名、邻近坐标交叉匹配,宝应县,5.47,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9755,Kaiyuan,开原市（辽宁省·铁岭市）,124.0814,42.542,中文行政地名与原名、邻近坐标交叉匹配,开原市,3.22,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7422,Shehong,射洪市（四川省·遂宁市）,105.3849,30.8912,中文行政地名与原名、邻近坐标交叉匹配,射洪市,1.81,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9953,Xintai,新泰市（山东省·泰安市）,117.7353,35.8941,中文行政地名与原名、邻近坐标交叉匹配,新泰市,4.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9791,Shanxian,单县（山东·单县）,116.0849,34.7931,原名与附近中文别名匹配,单县,5.47,https://www.geonames.org/1795921/
+9773,Zhoucun,周村区（山东省·淄博市）,117.8328,36.8073,中文行政地名与原名、邻近坐标交叉匹配,周村区,3.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9795,Gulou,鼓楼街道（山东省·济宁市·兖州区）,116.8103,35.5484,中文行政地名与原名、邻近坐标交叉匹配,鼓楼街道,3.06,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10679,Zixing,资兴市（湖南省·郴州市）,113.2299,25.9602,中文行政地名与原名、邻近坐标交叉匹配,资兴市,2.72,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11656,Putuo District,普陀区（浙江省·舟山市）,122.238,29.9628,中文行政地名与原名、邻近坐标交叉匹配,普陀区,9.15,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6589,Jiangyou,江油市（四川省·绵阳市）,104.7476,31.7715,中文行政地名与原名、邻近坐标交叉匹配,江油市,1.48,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9723,Zouping,邹平市（山东省·滨州市）,117.7628,36.8953,中文行政地名与原名、邻近坐标交叉匹配,邹平市,3.05,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6265,Qionglai,邛崃市（四川省·成都市）,103.4663,30.4074,中文行政地名与原名、邻近坐标交叉匹配,邛崃市,1.08,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+4394,Linxia,临夏回族自治州（甘肃省）,103.2094,35.5921,中文行政地名与原名、邻近坐标交叉匹配,临夏回族自治州,1.83,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11577,Fenghua District,奉化区（浙江省·宁波市）,121.4199,29.6811,中文行政地名与原名、邻近坐标交叉匹配,奉化区,2.3,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11535,Xinchang,新昌县（浙江省·绍兴市）,120.89,29.5105,中文行政地名与原名、邻近坐标交叉匹配,新昌县,2.07,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11203,Yantian District,盐田区（广东省·深圳市）,114.2603,22.571,中文行政地名与原名、邻近坐标交叉匹配,盐田区,1.93,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10183,Yishui,沂水县（山东省·临沂市）,118.6182,35.7803,中文行政地名与原名、邻近坐标交叉匹配,沂水县,2.3,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11005,Conghua,从化区（广东省·广州市）,113.5841,23.5353,中文行政地名与原名、邻近坐标交叉匹配,从化区,2.29,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10657,Wendeng,文登区（山东省·威海市）,122.0653,37.208,中文行政地名与原名、邻近坐标交叉匹配,文登区,0.88,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10565,Sihong County,泗洪县（江苏省·宿迁市）,118.1993,33.4809,中文行政地名与原名、邻近坐标交叉匹配,泗洪县,2.73,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8439,Hancheng,韩城市（陕西省·渭南市）,110.4454,35.4784,中文行政地名与原名、邻近坐标交叉匹配,韩城市,0.56,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11077,Yudu,红旗附近城市中心（江西·赣州）,115.4143,25.9686,附近地名描述，原名待核实,红旗,0.6,https://www.geonames.org/7650118/
+10801,Binhai,滨海县（江苏省·盐城市）,119.8109,34.0058,中文行政地名与原名、邻近坐标交叉匹配,滨海县,1.91,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11281,Lin'an District,临安区（浙江省·杭州市）,119.7166,30.2277,中文行政地名与原名、邻近坐标交叉匹配,临安区,1.97,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11385,Fengshun,丰顺县（广东省·梅州市）,116.1614,23.7611,中文行政地名与原名、邻近坐标交叉匹配,丰顺县,3.24,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11303,Wuhua,五华县（广东省·梅州市）,115.7722,23.9242,中文行政地名与原名、邻近坐标交叉匹配,五华县,1.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+2231,Hotan,和田（新疆·和田）,79.9272,37.1155,原名与附近中文别名匹配,和田,4.63,https://www.geonames.org/1281017/
+9293,Zhaishang,寨上街道（天津市·滨海新区）,117.8029,39.242,中文行政地名与原名、邻近坐标交叉匹配,寨上街道,2.68,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10235,Lanling,兰陵县（山东省·临沂市）,118.0469,34.8629,中文行政地名与原名、邻近坐标交叉匹配,兰陵县,2.78,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11179,Ruijin,瑞金市（江西省·赣州市）,116.0291,25.876,中文行政地名与原名、邻近坐标交叉匹配,瑞金市,1.79,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9349,Nangang Industrial Zone,唐家河附近城市中心（天津）,117.5241,38.7437,附近地名描述，原名待核实,唐家河,3.67,https://www.geonames.org/1793395/
+11399,Pujiang,浦江县（浙江省·金华市）,119.9163,29.4508,中文行政地名与原名、邻近坐标交叉匹配,浦江县,1.94,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9677,Caoxian,曹县（山东省·菏泽市）,115.5351,34.8542,中文行政地名与原名、邻近坐标交叉匹配,曹县,2.77,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10349,Laixi,莱西市（山东省·青岛市）,120.5207,36.8733,中文行政地名与原名、邻近坐标交叉匹配,莱西市,2.32,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9139,Qugou,曲沟镇（河南省·安阳市·安阳县）,114.1489,36.122,中文行政地名与原名、邻近坐标交叉匹配,曲沟镇,6.43,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11145,Boluo,博罗县（广东省·惠州市）,114.2766,23.176,中文行政地名与原名、邻近坐标交叉匹配,博罗县,2.07,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11063,Getian,新联村附近城市中心（广东·广州）,113.8023,23.2929,附近地名描述，原名待核实,新联村,1.53,https://www.geonames.org/7009816/
+10001,Huancheng,欢城镇（山东省·济宁市·微山县）,117.0937,34.9326,中文行政地名与原名、邻近坐标交叉匹配,欢城镇,3.61,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6634,Qingbaijiang,青白江区（四川省·成都市）,104.2357,30.887,中文行政地名与原名、邻近坐标交叉匹配,青白江区,2.1,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10991,Jiangdu District,江都区（江苏省·扬州市）,119.5791,32.4391,中文行政地名与原名、邻近坐标交叉匹配,江都区,0.27,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11243,Zijin,紫金县（广东省·河源市）,115.1758,23.6356,中文行政地名与原名、邻近坐标交叉匹配,紫金县,1.63,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10579,Xugou,墟沟街道（江苏省·连云港市·连云区）,119.4031,34.7408,中文行政地名与原名、邻近坐标交叉匹配,墟沟街道,2.68,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11233,Anji,安吉县（浙江省·湖州市）,119.6582,30.6385,中文行政地名与原名、邻近坐标交叉匹配,安吉县,2.79,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10961,Heshan,鹤山市（广东省·江门市）,112.9536,22.7628,中文行政地名与原名、邻近坐标交叉匹配,鹤山市,1.97,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9013,Jizhou,蓟州区（天津市）,117.3854,40.0412,中文行政地名与原名、邻近坐标交叉匹配,蓟州区,2.74,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11099,Jaingbian,夏埠附近城市中心（江西·鹰潭）,117.0331,28.2387,附近地名描述，原名待核实,夏埠,1.28,https://www.geonames.org/1924202/
+10545,Yanghe,洋河镇（江苏省·宿迁市·宿城区）,118.3733,33.7757,中文行政地名与原名、邻近坐标交叉匹配,洋河镇,1.26,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10789,Lechang,乐昌市（广东省·韶关市）,113.3421,25.1359,中文行政地名与原名、邻近坐标交叉匹配,乐昌市,1.26,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9907,Gangcheng,钢城区（山东省·济南市）,117.8321,36.0957,中文行政地名与原名、邻近坐标交叉匹配,钢城区,3.69,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7817,Chengguan,城关街道（陕西省·铜川市·印台区）,109.0909,35.081,中文行政地名与原名、邻近坐标交叉匹配,城关街道,3.95,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10837,Funing,阜宁县（江苏省·盐城市）,119.7887,33.7757,中文行政地名与原名、邻近坐标交叉匹配,阜宁县,2.26,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10639,Xuwen,徐闻县（广东省·湛江市）,110.1706,20.3266,中文行政地名与原名、邻近坐标交叉匹配,徐闻县,1.36,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9675,Gongzhuling,公主岭市（吉林省·长春市）,124.8172,43.507,中文行政地名与原名、邻近坐标交叉匹配,公主岭市,1.08,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9101,Fengfeng,峰峰镇（河北省·邯郸市·峰峰矿区）,114.2143,36.4248,中文行政地名与原名、邻近坐标交叉匹配,峰峰镇,7.03,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10503,Ganyu,赣榆区（江苏省·连云港市）,119.1479,34.8454,中文行政地名与原名、邻近坐标交叉匹配,赣榆区,2.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10173,Xiangyin,湘阴县（湖南省·岳阳市）,112.8878,28.6846,中文行政地名与原名、邻近坐标交叉匹配,湘阴县,0.9,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9641,Xinmin,新民市（辽宁省·沈阳市）,122.8172,42.0072,中文行政地名与原名、邻近坐标交叉匹配,新民市,4.81,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10627,Siyang,泗阳县（江苏省·宿迁市）,118.7181,33.715,中文行政地名与原名、邻近坐标交叉匹配,泗阳县,1.68,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10945,Yizheng,仪征市（江苏省·扬州市）,119.171,32.2796,中文行政地名与原名、邻近坐标交叉匹配,仪征市,1.93,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9691,Shuantaizi,宋家村附近城市中心（辽宁·盘锦）,122.0281,41.2128,附近地名描述，原名待核实,宋家村,0.93,https://www.geonames.org/11521774/
+10261,Juxian,莒县（山东省·日照市）,118.8141,35.5877,中文行政地名与原名、邻近坐标交叉匹配,莒县,2.67,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8867,Wenshan,文山市（云南省·文山壮族苗族自治州）,104.2363,23.3765,中文行政地名与原名、邻近坐标交叉匹配,文山市,1.73,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6330,Pengzhou,彭州市（四川省·成都市）,103.9536,30.9727,中文行政地名与原名、邻近坐标交叉匹配,彭州市,2.79,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9735,Lixian,澧县（湖南省·常德市）,111.7679,29.647,中文行政地名与原名、邻近坐标交叉匹配,澧县,0.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9233,Dajindian,大金店镇（河南省·郑州市·登封市）,113.0241,34.3752,中文行政地名与原名、邻近坐标交叉匹配,大金店镇,4.14,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10207,Gushi,固始县（河南省·信阳市）,115.6692,32.1848,中文行政地名与原名、邻近坐标交叉匹配,固始县,1.44,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9531,Linying,临颍县（河南省·漯河市）,113.9351,33.8278,中文行政地名与原名、邻近坐标交叉匹配,临颍县,0.59,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9683,Feicheng,肥城市（山东省·泰安市）,116.76,36.1922,中文行政地名与原名、邻近坐标交叉匹配,肥城市,1.43,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6298,Chongzhou,崇州市（四川省·成都市）,103.6823,30.6342,中文行政地名与原名、邻近坐标交叉匹配,崇州市,0.38,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10603,Rushan,乳山市（山东省·威海市）,121.5426,36.9041,中文行政地名与原名、邻近坐标交叉匹配,乳山市,2.37,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9089,Yongnian,永年区（河北省·邯郸市）,114.4792,36.7853,中文行政地名与原名、邻近坐标交叉匹配,永年区,7.62,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8699,Qijiang,綦江区（重庆市）,106.6691,29.0376,中文行政地名与原名、邻近坐标交叉匹配,綦江区,1.19,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10505,Mouping,城北附近城市中心（山东·烟台）,121.5959,37.3977,附近地名描述，原名待核实,城北,0.51,https://www.geonames.org/8632186/
+10175,Lingshan,灵山县（广西壮族自治区·钦州市）,109.2809,22.3876,中文行政地名与原名、邻近坐标交叉匹配,灵山县,4.23,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11659,Xiangshan County,象山县（浙江省·宁波市）,121.8803,29.4679,中文行政地名与原名、邻近坐标交叉匹配,象山县,1.66,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10255,Qidong,祁东县（湖南省·衡阳市）,112.1013,26.7867,中文行政地名与原名、邻近坐标交叉匹配,祁东县,2.2,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10707,Dianbai,电白区（广东省·茂名市）,111.0011,21.5178,中文行政地名与原名、邻近坐标交叉匹配,电白区,2.02,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8479,Pingyao,平遥县（山西省·晋中市）,112.1726,37.2036,中文行政地名与原名、邻近坐标交叉匹配,平遥县,1.25,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11437,Haiyan,海盐县（浙江省·嘉兴市）,120.9331,30.5315,中文行政地名与原名、邻近坐标交叉匹配,海盐县,1.85,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11237,Yushan,玉山县（江西省·上饶市）,118.2389,28.6931,中文行政地名与原名、邻近坐标交叉匹配,玉山县,1.37,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10737,Rongcheng,荣成市（山东省·威海市）,122.4383,37.1507,中文行政地名与原名、邻近坐标交叉匹配,荣成市,5.32,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9359,Huaxian,滑县（河南省·安阳市）,114.5278,35.5702,中文行政地名与原名、邻近坐标交叉匹配,滑县,1.22,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9963,Linquan,临泉县（安徽省·阜阳市）,115.25,33.0654,中文行政地名与原名、邻近坐标交叉匹配,临泉县,2.71,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10107,Shaodong,邵东市（湖南省·邵阳市）,111.735,27.2516,中文行政地名与原名、邻近坐标交叉匹配,邵东市,2.1,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8175,Chenggong,呈贡区（云南省·昆明市）,102.822,24.8923,中文行政地名与原名、邻近坐标交叉匹配,呈贡区,0.55,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11221,Longchuan,龙川县（广东省·河源市）,115.2551,24.1042,中文行政地名与原名、邻近坐标交叉匹配,龙川县,1.18,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8187,Gujiao,古交市（山西省·太原市）,112.1685,37.9102,中文行政地名与原名、邻近坐标交叉匹配,古交市,1.26,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10297,Fengcheng,凤城市（辽宁省·丹东市）,124.033,40.4308,中文行政地名与原名、邻近坐标交叉匹配,凤城市,4.59,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9167,Lingyuan,凌源市（辽宁省·朝阳市）,119.4068,41.2533,中文行政地名与原名、邻近坐标交叉匹配,凌源市,0.19,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6739,Baode,保德县（山西省·忻州市）,111.0752,39.0372,中文行政地名与原名、邻近坐标交叉匹配,保德县,1.79,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9217,Shangjie,上街区（河南省·郑州市）,113.3038,34.8106,中文行政地名与原名、邻近坐标交叉匹配,上街区,1.09,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7521,Huairen,怀仁市（山西省·朔州市）,113.1124,39.8221,中文行政地名与原名、邻近坐标交叉匹配,怀仁市,1.39,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10007,Pingyi,平邑县（山东省·临沂市）,117.6328,35.5178,中文行政地名与原名、邻近坐标交叉匹配,平邑县,1.4,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10911,Yingde,英德市（广东省·清远市）,113.4025,24.2006,中文行政地名与原名、邻近坐标交叉匹配,英德市,2.15,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+2003,Pingtung City,屏东市（台湾省·屏东市）,120.4822,22.6502,原名与附近中文别名匹配,屏东市,1.64,https://www.geonames.org/11696331/
+10471,Donghai,东海县（江苏省·连云港市）,118.7845,34.5405,中文行政地名与原名、邻近坐标交叉匹配,东海县,2.43,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11029,Xingguo,兴国县（江西省·赣州市）,115.3434,26.3226,中文行政地名与原名、邻近坐标交叉匹配,兴国县,3.52,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7584,Simao,思茅街道（云南省·普洱市·思茅区）,100.9689,22.7878,中文行政地名与原名、邻近坐标交叉匹配,思茅街道,1.29,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11646,Quangang,泉港区（福建省·泉州市）,118.9233,25.1443,中文行政地名与原名、邻近坐标交叉匹配,泉港区,0.52,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10597,Huazhou,化州市（广东省·茂名市）,110.6422,21.6633,中文行政地名与原名、邻近坐标交叉匹配,化州市,0.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10705,Guannan,灌南县（江苏省·连云港市）,119.3549,34.1057,中文行政地名与原名、邻近坐标交叉匹配,灌南县,3.32,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8859,Xushui District,徐水区（河北省·保定市）,115.6419,39.0283,中文行政地名与原名、邻近坐标交叉匹配,徐水区,1.82,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10741,Lianshui County,涟水县（江苏省·淮安市）,119.2759,33.7844,中文行政地名与原名、邻近坐标交叉匹配,涟水县,0.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11573,Tiantai County,天台县（浙江省·台州市）,121.0195,29.1483,中文行政地名与原名、邻近坐标交叉匹配,天台县,0.59,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10537,Suixi,遂溪县（广东省·湛江市）,110.2535,21.3806,中文行政地名与原名、邻近坐标交叉匹配,遂溪县,0.42,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6619,Guanghan,广汉市（四川省·德阳市）,104.2745,30.9684,中文行政地名与原名、邻近坐标交叉匹配,广汉市,2.05,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+1130,Yarkand,城西附近城市中心（新疆·喀什）,77.2424,38.4108,附近地名描述，原名待核实,城西,0.4,https://www.geonames.org/13462437/
+6859,Dong,东区（四川省·攀枝花市）,101.7296,26.5166,中文行政地名与原名、邻近坐标交叉匹配,东区,4.38,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7664,Nanbu,南部县（四川省·南充市）,106.0521,31.3546,中文行政地名与原名、邻近坐标交叉匹配,南部县,0.81,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8265,Rongchang,荣昌区（重庆市）,105.6079,29.4124,中文行政地名与原名、邻近坐标交叉匹配,荣昌区,0.64,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10019,Taihe,太和县（安徽省·阜阳市）,115.6205,33.1778,中文行政地名与原名、邻近坐标交叉匹配,太和县,1.52,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10141,Feixian,费县（山东省·临沂市）,117.9761,35.273,中文行政地名与原名、邻近坐标交叉匹配,费县,0.76,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+1356,Nantou City,南投市（台湾省·南投市）,120.6784,23.9452,原名与附近中文别名匹配,南投市,2.6,https://www.geonames.org/11696327/
+11123,Ningdu,宁都县附近城市中心（江西·赣州）,116.0119,26.4786,附近地名描述，原名待核实,宁都县,0.44,https://www.geonames.org/1800855/
+10377,Beiliu,北流镇（广西壮族自治区·玉林市·北流市）,110.3384,22.7044,中文行政地名与原名、邻近坐标交叉匹配,北流镇,1.6,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11567,Xianju County,仙居县（浙江省·台州市）,120.7295,28.8462,中文行政地名与原名、邻近坐标交叉匹配,仙居县,0.97,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9075,Tang'erli,堂二里镇（河北省·廊坊市·霸州市）,116.7344,39.1084,中文行政地名与原名、邻近坐标交叉匹配,堂二里镇,4.68,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6901,Jintang,金堂县（四川省·成都市）,104.4273,30.8055,中文行政地名与原名、邻近坐标交叉匹配,金堂县,7.04,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9931,Nan County,南县（湖南省·益阳市）,112.3956,29.3741,中文行政地名与原名、邻近坐标交叉匹配,南县,1.03,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6180,Jungar,准格尔附近城市中心（内蒙古·准格尔）,111.2298,39.8668,附近地名描述，原名待核实,准格尔,0.26,https://www.geonames.org/1804940/
+2072,Kuqa,萨喀古村附近城市中心（新疆·阿克苏）,82.9933,41.7089,附近地名描述，原名待核实,萨喀古村,1.5,https://www.geonames.org/12067894/
+9687,Zhongxiang,钟祥市（湖北省·荆门市）,112.5813,31.1829,中文行政地名与原名、邻近坐标交叉匹配,钟祥市,1.59,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8649,Houma,侯马市（山西省·临汾市）,111.3523,35.6227,中文行政地名与原名、邻近坐标交叉匹配,侯马市,2.38,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10971,Huolong,火龙街道（安徽省·芜湖市·弋江区）,118.4125,31.2473,中文行政地名与原名、邻近坐标交叉匹配,火龙街道,0.56,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10157,Ningxiang,宁乡市（湖南省·长沙市）,112.5468,28.2599,中文行政地名与原名、邻近坐标交叉匹配,宁乡市,2.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11275,Jiangshan,江山市（浙江省·衢州市）,118.6026,28.7101,中文行政地名与原名、邻近坐标交叉匹配,江山市,4.73,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9565,Zaoyang,枣阳市（湖北省·襄阳市）,112.7437,32.1287,中文行政地名与原名、邻近坐标交叉匹配,枣阳市,3.34,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8386,Tongliang,铜梁区（重庆市）,106.0851,29.8433,中文行政地名与原名、邻近坐标交叉匹配,铜梁区,2.24,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9999,Peixian,沛县（江苏省·徐州市）,116.9237,34.7408,中文行政地名与原名、邻近坐标交叉匹配,沛县,3.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10955,Jinxian,进贤县（江西省·南昌市）,116.2432,28.3787,中文行政地名与原名、邻近坐标交叉匹配,进贤县,0.69,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10919,Sheyang,射阳县（江苏省·盐城市）,120.2587,33.7757,中文行政地名与原名、邻近坐标交叉匹配,射阳县,6.86,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9991,Yiyuan,沂源县（山东省·淄博市）,118.1748,36.1878,中文行政地名与原名、邻近坐标交叉匹配,沂源县,0.42,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11031,Dongxiang,东乡区（江西省·抚州市）,116.6043,28.2429,中文行政地名与原名、邻近坐标交叉匹配,东乡区,1.33,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5907,Maiji,麦积区（甘肃省·天水市）,105.8745,34.5579,中文行政地名与原名、邻近坐标交叉匹配,麦积区,2.82,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5495,Dalad,树林召附近城市中心（内蒙古·鄂尔多斯）,110.0112,40.395,附近地名描述，原名待核实,树林召,1.36,https://www.geonames.org/2034758/
+9927,Xinhua,新化县（湖南省·娄底市）,111.3185,27.7426,中文行政地名与原名、邻近坐标交叉匹配,新化县,1.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11329,Tonglu County,桐庐县（浙江省·杭州市）,119.6906,29.8006,中文行政地名与原名、邻近坐标交叉匹配,桐庐县,0.71,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6957,Zhongjiang,中江县（四川省·德阳市）,104.6648,31.0499,中文行政地名与原名、邻近坐标交叉匹配,中江县,2.32,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6197,Dayi,大邑县（四川省·成都市）,103.5246,30.57,中文行政地名与原名、邻近坐标交叉匹配,大邑县,2.59,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10829,Xinxing,新兴县（广东省·云浮市）,112.2126,22.7086,中文行政地名与原名、邻近坐标交叉匹配,新兴县,2.08,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5659,Gangu,甘谷县（甘肃省·天水市）,105.3276,34.7626,中文行政地名与原名、邻近坐标交叉匹配,甘谷县,3.02,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9767,Boxing,博兴县（山东省·滨州市）,118.1453,37.1595,中文行政地名与原名、邻近坐标交叉匹配,博兴县,2.47,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9955,Yingcheng,应城市（湖北省·孝感市）,113.571,30.947,中文行政地名与原名、邻近坐标交叉匹配,应城市,1.66,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9557,Xingcheng,兴城市（辽宁省·葫芦岛市）,120.7401,40.6193,中文行政地名与原名、邻近坐标交叉匹配,兴城市,2.09,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8681,Dianjiang,垫江县（重庆市）,107.345,30.3304,中文行政地名与原名、邻近坐标交叉匹配,垫江县,0.61,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11021,Lishui,溧水区（江苏省·南京市）,119.0419,31.6683,中文行政地名与原名、邻近坐标交叉匹配,溧水区,1.42,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9983,Jianli,监利县（湖北省·荆州市）,112.8999,29.8262,中文行政地名与原名、邻近坐标交叉匹配,监利县,0.58,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7978,Sanyuan,三原县（陕西省·咸阳市）,108.9333,34.6102,中文行政地名与原名、邻近坐标交叉匹配,三原县,1.93,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10011,Yuanjiang,沅江市（湖南省·益阳市）,112.3711,28.8504,中文行政地名与原名、邻近坐标交叉匹配,沅江市,1.03,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7075,Renshou,仁寿县（四川省·眉山市）,104.1501,30.0013,中文行政地名与原名、邻近坐标交叉匹配,仁寿县,0.93,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10231,Qiyang,祁阳县（湖南省·永州市）,111.8436,26.601,中文行政地名与原名、邻近坐标交叉匹配,祁阳县,1.66,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5291,Longxi,陇西县（甘肃省·定西市）,104.6529,34.985,中文行政地名与原名、邻近坐标交叉匹配,陇西县,2.99,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9305,Qinghe,清河县（河北省·邢台市）,115.6692,37.0626,中文行政地名与原名、邻近坐标交叉匹配,清河县,1.86,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11247,Rudong,如东县（江苏省·南通市）,121.1614,32.3097,中文行政地名与原名、邻近坐标交叉匹配,如东县,4.12,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10193,Yinan,沂南县（山东省·临沂市）,118.4618,35.544,中文行政地名与原名、邻近坐标交叉匹配,沂南县,1.61,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10135,Hengzhou,横州镇（广西壮族自治区·南宁市·横县）,109.2729,22.6919,中文行政地名与原名、邻近坐标交叉匹配,横州镇,1.78,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9699,Diaobingshan,调兵山街道（辽宁省·铁岭市·调兵山市）,123.5458,42.4603,中文行政地名与原名、邻近坐标交叉匹配,调兵山街道,2.46,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10757,Lujiang,庐江县（安徽省·合肥市）,117.2921,31.2558,中文行政地名与原名、邻近坐标交叉匹配,庐江县,0.63,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9487,Laoling,开元社区附近城市中心（山东·德州）,117.2092,37.7422,附近地名描述，原名待核实,开元社区,0.47,https://www.geonames.org/12180451/
+9279,Wei,魏县（河北省·邯郸市）,114.9185,36.359,中文行政地名与原名、邻近坐标交叉匹配,魏县,2.54,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10233,Lingling,零陵区（湖南省·永州市）,111.6202,26.2382,中文行政地名与原名、邻近坐标交叉匹配,零陵区,2.08,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11151,Rugao,如皋市（江苏省·南通市）,120.561,32.4003,中文行政地名与原名、邻近坐标交叉匹配,如皋市,3.04,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6055,Jingbian,靖边县（陕西省·榆林市）,108.7951,37.5919,中文行政地名与原名、邻近坐标交叉匹配,靖边县,1.54,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11039,Dafeng,大丰区（江苏省·盐城市）,120.4465,33.1995,中文行政地名与原名、邻近坐标交叉匹配,大丰区,5.7,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11033,Gaochun,高淳区（江苏省·南京市）,118.9167,31.3503,中文行政地名与原名、邻近坐标交叉匹配,高淳区,2.53,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11107,Nancheng,南城县（江西省·抚州市）,116.6406,27.5732,中文行政地名与原名、邻近坐标交叉匹配,南城县,0.44,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+2242,Hualien,花莲市（台湾省·花莲市）,121.5975,23.9745,原名与附近中文别名匹配,花莲市,0.76,https://www.geonames.org/1674504/
+10345,Linshu,临沭县（山东省·临沂市）,118.6298,34.9152,中文行政地名与原名、邻近坐标交叉匹配,临沭县,2.8,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10129,Xiaoxian,萧县（安徽省·宿州市）,116.9379,34.1839,中文行政地名与原名、邻近坐标交叉匹配,萧县,1.85,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11069,Yangzhong,扬中市（江苏省·镇江市）,119.8054,32.2365,中文行政地名与原名、邻近坐标交叉匹配,扬中市,0.74,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8617,Wangjiazhai,汪家寨镇（贵州省·六盘水市·钟山区）,104.8076,26.6854,中文行政地名与原名、邻近坐标交叉匹配,汪家寨镇,1.51,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9267,Ninghe,宁河区（天津市）,117.7995,39.3222,中文行政地名与原名、邻近坐标交叉匹配,宁河区,3.27,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11515,Haojiang,濠江区（广东省·汕头市）,116.6994,23.2637,中文行政地名与原名、邻近坐标交叉匹配,濠江区,4.66,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8205,Yingshan,营山县（四川省·南充市）,106.5665,31.0842,中文行政地名与原名、邻近坐标交叉匹配,营山县,0.58,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10005,Taojiang County,桃江县（湖南省·益阳市）,112.1344,28.5359,中文行政地名与原名、邻近坐标交叉匹配,桃江县,3.06,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8931,Liangmatai,晾马台镇（河北省·保定市·容城县）,116.0427,39.1173,中文行政地名与原名、邻近坐标交叉匹配,晾马台镇,3.38,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8277,Pingchang County,平昌县（四川省·巴中市）,107.0881,31.5737,中文行政地名与原名、邻近坐标交叉匹配,平昌县,2.29,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9165,Xinzhuangying,辛庄营乡（河北省·邯郸市·邯郸冀南新区）,114.4643,36.4732,中文行政地名与原名、邻近坐标交叉匹配,辛庄营乡,1.54,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11597,Nan'an,南安市（福建省·泉州市）,118.3599,25.0099,中文行政地名与原名、邻近坐标交叉匹配,南安市,5.85,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10413,Huaiyuan,怀远县（安徽省·蚌埠市）,117.2212,32.9789,中文行政地名与原名、邻近坐标交叉匹配,怀远县,0.96,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9401,Zhongmu County,中牟县（河南省·郑州市）,113.9974,34.7191,中文行政地名与原名、邻近坐标交叉匹配,中牟县,1.51,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7957,Fushun,富顺县（四川省·自贡市）,104.9772,29.1824,中文行政地名与原名、邻近坐标交叉匹配,富顺县,0.65,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+1344,Kargilik,喀格勒克附近城市中心（新疆·喀什）,77.4203,37.8837,附近地名描述，原名待核实,喀格勒克,0.34,https://www.geonames.org/13462441/
+11547,Yunxiao,云霄县（福建省·漳州市）,117.3392,23.9535,中文行政地名与原名、邻近坐标交叉匹配,云霄县,1.39,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11650,Xiapu,霞浦县（福建省·宁德市）,120.0032,26.8881,中文行政地名与原名、邻近坐标交叉匹配,霞浦县,0.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10049,Mengyin,蒙阴县（山东省·临沂市）,117.94,35.7102,中文行政地名与原名、邻近坐标交叉匹配,蒙阴县,1.24,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10307,Yong'an,永安镇（湖南省·长沙市·浏阳市）,113.258,28.209,中文行政地名与原名、邻近坐标交叉匹配,永安镇,3.68,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7601,Zizhong,资中县（四川省·内江市）,104.8475,29.7835,中文行政地名与原名、邻近坐标交叉匹配,资中县,1.82,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10251,Zhuanghe,庄河市（辽宁省·大连市）,123.0001,39.697,中文行政地名与原名、邻近坐标交叉匹配,庄河市,2.46,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8470,Qu,渠县（四川省·达州市）,106.9697,30.8355,中文行政地名与原名、邻近坐标交叉匹配,渠县,1.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10425,Xishui County,浠水县（湖北省·黄冈市）,115.2565,30.4544,中文行政地名与原名、邻近坐标交叉匹配,浠水县,1.48,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10091,Guoyang,孙楼附近城市中心（安徽·亳州市）,116.2001,33.5069,附近地名描述，原名待核实,孙楼,1.4,https://www.geonames.org/11440612/
+10635,Dingyuan,定远县（安徽省·滁州市）,117.691,32.5297,中文行政地名与原名、邻近坐标交叉匹配,定远县,1.5,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11297,Jiande,建德市（浙江省·杭州市）,119.2743,29.4721,中文行政地名与原名、邻近坐标交叉匹配,建德市,1.62,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10699,Huaiji,怀集县（广东省·肇庆市）,112.1784,23.9201,中文行政地名与原名、邻近坐标交叉匹配,怀集县,0.85,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7274,Mianxian,勉县（陕西省·汉中市）,106.6844,33.1475,中文行政地名与原名、邻近坐标交叉匹配,勉县,1.44,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9033,Yunyang,郧阳区（湖北省·十堰市）,110.8106,32.8406,中文行政地名与原名、邻近坐标交叉匹配,郧阳区,0.75,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10549,Guiyi,归义镇（广西壮族自治区·梧州市·岑溪市）,111.0866,22.9088,中文行政地名与原名、邻近坐标交叉匹配,归义镇,1.1,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10583,Guiyang,桂阳县（湖南省·郴州市）,112.7324,25.7497,中文行政地名与原名、邻近坐标交叉匹配,桂阳县,1.39,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10303,Wulian,五莲县（山东省·日照市）,119.1983,35.7628,中文行政地名与原名、邻近坐标交叉匹配,五莲县,1.75,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8316,Yuechi,岳池县（四川省·广安市）,106.4463,30.5443,中文行政地名与原名、邻近坐标交叉匹配,岳池县,0.02,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9231,Danjiangkou,丹江口市（湖北省·十堰市）,111.5045,32.547,中文行政地名与原名、邻近坐标交叉匹配,丹江口市,1.41,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10547,Dongcun,东村街道（山东省·烟台市·海阳市）,121.1699,36.7765,中文行政地名与原名、邻近坐标交叉匹配,东村街道,1.16,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9595,Heishan,黑山街道（辽宁省·锦州市·黑山县）,122.1081,41.6908,中文行政地名与原名、邻近坐标交叉匹配,黑山街道,2.51,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9929,Nanhuayuan,南岭附近城市中心（辽宁·抚顺）,123.9345,41.8309,附近地名描述，原名待核实,南岭,0.48,https://www.geonames.org/11947228/
+10331,Junan,莒南县（山东省·临沂市）,118.8242,35.1857,中文行政地名与原名、邻近坐标交叉匹配,莒南县,1.67,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10115,Funan,阜南县（安徽省·阜阳市）,115.5795,32.6419,中文行政地名与原名、邻近坐标交叉匹配,阜南县,3.28,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9461,Dongliang,东梁镇（辽宁省·阜新市·阜新蒙古族自治县）,121.6846,41.9484,中文行政地名与原名、邻近坐标交叉匹配,东梁镇,10.5,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10249,Xinzhou District,新洲区（湖北省·武汉市）,114.8001,30.8441,中文行政地名与原名、邻近坐标交叉匹配,新洲区,0.79,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5317,Yakeshi/Yaysi,喜桂图旗附近城市中心（内蒙古·呼伦贝尔）,120.7239,49.286,附近地名描述，原名待核实,喜桂图旗,0.75,https://www.geonames.org/2033536/
+9059,Da'an,大安市（吉林省·白城市）,124.2843,45.5009,中文行政地名与原名、邻近坐标交叉匹配,大安市,1.75,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9797,Huantai,桓台县（山东省·淄博市）,118.0975,36.9569,中文行政地名与原名、邻近坐标交叉匹配,桓台县,1.15,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8825,Zhong,忠县（重庆市）,108.0492,30.3133,中文行政地名与原名、邻近坐标交叉匹配,忠县,1.0,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9943,Fengxian,丰县（江苏省·徐州市）,116.6037,34.6973,中文行政地名与原名、邻近坐标交叉匹配,丰县,0.29,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9131,Xichuan,淅川县（河南省·南阳市）,111.4827,33.1302,中文行政地名与原名、邻近坐标交叉匹配,淅川县,2.07,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8163,Hangkongjidi,阎良区附近城市中心（陕西·西安）,109.2147,34.6581,附近地名描述，原名待核实,阎良区,1.15,https://www.geonames.org/11370151/
+7140,Santai,三台县（四川省·绵阳市）,105.0955,31.1014,中文行政地名与原名、邻近坐标交叉匹配,三台县,0.57,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9061,Huaxi,花溪区（贵州省·贵阳市）,106.6647,26.428,中文行政地名与原名、邻近坐标交叉匹配,花溪区,1.78,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8497,Jianshui,建水县（云南省·红河哈尼族彝族自治州）,102.8175,23.6189,中文行政地名与原名、邻近坐标交叉匹配,建水县,2.94,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10817,Quanjiao,全椒县（安徽省·滁州市）,118.2696,32.1029,中文行政地名与原名、邻近坐标交叉匹配,全椒县,1.6,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9745,Sanzhouyi,三洲驿街道（湖南省·常德市·津市市）,111.8871,29.6384,中文行政地名与原名、邻近坐标交叉匹配,三洲驿街道,0.66,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11363,Jiexi,揭西县（广东省·揭阳市）,115.8299,23.435,中文行政地名与原名、邻近坐标交叉匹配,揭西县,1.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10269,Nianzhuang,碾庄镇（江苏省·徐州市·邳州市）,117.755,34.323,中文行政地名与原名、邻近坐标交叉匹配,碾庄镇,3.59,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10659,Shucheng,舒城县（安徽省·六安市）,116.9414,31.4706,中文行政地名与原名、邻近坐标交叉匹配,舒城县,1.39,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10375,Changning,常宁市（湖南省·衡阳市）,112.3938,26.4153,中文行政地名与原名、邻近坐标交叉匹配,常宁市,1.73,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10165,Baiyun,白云（湖南）,113.4079,29.502,原名与附近中文别名匹配,白云,1.12,https://www.geonames.org/8707499/
+9769,Gong'an,公安县（湖北省·荆州市）,112.2177,30.0653,中文行政地名与原名、邻近坐标交叉匹配,公安县,1.81,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10043,Weishan,微山县（山东省·济宁市）,117.1301,34.8149,中文行政地名与原名、邻近坐标交叉匹配,微山县,0.52,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9573,Dangyang,当阳市（湖北省·宜昌市）,111.7891,30.8355,中文行政地名与原名、邻近坐标交叉匹配,当阳市,1.08,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8341,Tonghai,通海县（云南省·玉溪市）,102.784,24.1294,中文行政地名与原名、邻近坐标交叉匹配,通海县,5.39,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10719,Xuyi County,盱眙县（江苏省·淮安市）,118.5334,33.0048,中文行政地名与原名、邻近坐标交叉匹配,盱眙县,2.25,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10383,Lingbi,灵璧县（安徽省·宿州市）,117.5678,33.5329,中文行政地名与原名、邻近坐标交叉匹配,灵璧县,1.69,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10137,Hong'an,红安县（湖北省·黄冈市）,114.6044,31.2859,中文行政地名与原名、邻近坐标交叉匹配,红安县,2.12,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9751,Zhenxiabo,三台子村附近城市中心（辽宁·铁岭）,123.7792,42.3469,附近地名描述，原名待核实,三台子村,0.41,https://www.geonames.org/11513763/
+1832,Ô-á-liâu / Kezihliao,石螺潭附近城市中心（台湾省·冈山区）,120.2724,22.7753,附近地名描述，原名待核实,石螺潭,0.3,https://www.geonames.org/1672620/
+9027,Yiyang County,宜阳县（河南省·洛阳市）,112.1943,34.5318,中文行政地名与原名、邻近坐标交叉匹配,宜阳县,1.7,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+332,Artush,光明路附近城市中心（新疆）,76.1695,39.7104,附近地名描述，原名待核实,光明路,0.77,https://www.geonames.org/12191838/
+9979,Yunmeng,云梦县（湖北省·孝感市）,113.7443,31.0327,中文行政地名与原名、邻近坐标交叉匹配,云梦县,1.56,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10211,Mengcheng,蒙城县（安徽省·亳州市）,116.5541,33.2557,中文行政地名与原名、邻近坐标交叉匹配,蒙城县,2.41,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11235,Changting,长汀县（福建省·龙岩市）,116.3624,25.8549,中文行政地名与原名、邻近坐标交叉匹配,长汀县,1.75,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8839,Qianxi,黔西县（贵州省·毕节市）,106.028,27.0275,中文行政地名与原名、邻近坐标交叉匹配,黔西县,1.8,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9759,Zhecheng,柘城县（河南省·商丘市）,115.2966,34.0883,中文行政地名与原名、邻近坐标交叉匹配,柘城县,1.77,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11513,Pinghe,平和县（福建省·漳州市）,117.3234,24.3891,中文行政地名与原名、邻近坐标交叉匹配,平和县,2.31,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8351,Wenshui,文水县（山西省·吕梁市）,112.0338,37.4374,中文行政地名与原名、邻近坐标交叉匹配,文水县,0.78,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8361,Yiliang,宜良县（云南省·昆明市）,103.1542,24.9301,中文行政地名与原名、邻近坐标交叉匹配,宜良县,0.86,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10783,Guangning,广宁县（广东省·肇庆市）,112.4364,23.644,中文行政地名与原名、邻近坐标交叉匹配,广宁县,1.17,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7205,Zalantun,兴华附近城市中心（内蒙古·呼伦贝尔）,122.7366,48.0099,附近地名描述，原名待核实,兴华,0.05,https://www.geonames.org/2033225/
+10419,Rong,容县（广西壮族自治区·玉林市）,110.5491,22.8629,中文行政地名与原名、邻近坐标交叉匹配,容县,1.58,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8500,Zhenxiong,镇雄县（云南省·昭通市）,104.8714,27.4419,中文行政地名与原名、邻近坐标交叉匹配,镇雄县,1.1,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11521,Jinyun County,缙云县（浙江省·丽水市）,120.0608,28.6379,中文行政地名与原名、邻近坐标交叉匹配,缙云县,4.69,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9311,Beipiao,北票市（辽宁省·朝阳市）,120.7556,41.8173,中文行政地名与原名、邻近坐标交叉匹配,北票市,2.19,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+2723,Fukang,阜康市（新疆维吾尔自治区·昌吉回族自治州）,87.9857,44.152,中文行政地名与原名、邻近坐标交叉匹配,阜康市,1.39,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+1908,Kuytun,北京路附近城市中心（新疆·昌吉）,84.9061,44.4089,附近地名描述，原名待核实,北京路,0.66,https://www.geonames.org/13606610/
+10807,Jinhu County,金湖县（江苏省·淮安市）,119.0006,33.0178,中文行政地名与原名、邻近坐标交叉匹配,金湖县,2.84,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11541,Zhao'an,诏安县（福建省·漳州市）,117.1768,23.7109,中文行政地名与原名、邻近坐标交叉匹配,诏安县,0.9,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8855,Tongzi,桐梓县（贵州省·遵义市）,106.8281,28.1411,中文行政地名与原名、邻近坐标交叉匹配,桐梓县,0.47,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7127,Xingxian,兴县（山西省·吕梁市）,111.0925,38.4684,中文行政地名与原名、邻近坐标交叉匹配,兴县,3.65,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10409,Luchuan,陆川县（广西壮族自治区·玉林市）,110.2568,22.3168,中文行政地名与原名、邻近坐标交叉匹配,陆川县,1.82,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8115,Tongnan,潼南区（重庆市）,105.821,30.1764,中文行政地名与原名、邻近坐标交叉匹配,潼南区,3.44,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10865,Ji'an County,吉安县（江西省·吉安市）,114.9106,27.0317,中文行政地名与原名、邻近坐标交叉匹配,吉安县,1.53,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9975,Xi,息县（河南省·信阳市）,114.7481,32.3572,中文行政地名与原名、邻近坐标交叉匹配,息县,0.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7402,Rongxian,荣县（四川省·自贡市）,104.4152,29.4508,中文行政地名与原名、邻近坐标交叉匹配,荣县,0.84,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9599,Pingyin,平阴县（山东省·济南市）,116.4483,36.28,中文行政地名与原名、邻近坐标交叉匹配,平阴县,2.09,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8709,Pingding County,平定县（山西省·阳泉市）,113.6325,37.8041,中文行政地名与原名、邻近坐标交叉匹配,平定县,3.07,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10161,Lixin,利辛县（安徽省·亳州市）,116.1844,33.1389,中文行政地名与原名、邻近坐标交叉匹配,利辛县,3.17,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7866,Anfu,安阜街道（四川省·宜宾市·翠屏区）,104.6246,28.8207,中文行政地名与原名、邻近坐标交叉匹配,安阜街道,3.49,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8811,Fengdu,三合附近城市中心（重庆·重庆市）,107.7314,29.8689,附近地名描述，原名待核实,三合,0.11,https://www.geonames.org/8406214/
+11661,Jinshang,锦尚镇（福建省·泉州市·石狮市）,118.7508,24.7497,中文行政地名与原名、邻近坐标交叉匹配,锦尚镇,2.95,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10221,Yangluo Subdistrict,阳逻街道（湖北省·武汉市·新洲区）,114.5652,30.6899,中文行政地名与原名、邻近坐标交叉匹配,阳逻街道,2.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10885,Suichuan,遂川县（江西省·吉安市）,114.5108,26.3141,中文行政地名与原名、邻近坐标交叉匹配,遂川县,1.78,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10799,Yangxi,阳西县（广东省·阳江市）,111.6317,21.7673,中文行政地名与原名、邻近坐标交叉匹配,阳西县,1.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9619,Duodao,掇刀区（湖北省·荆门市）,112.1906,30.9727,中文行政地名与原名、邻近坐标交叉匹配,掇刀区,2.41,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8957,Bozhou,播州区（贵州省·遵义市）,106.8415,27.5647,中文行政地名与原名、邻近坐标交叉匹配,播州区,2.52,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8937,Dashimiao,大石庙镇（河北省·承德市·双桥区）,117.9404,40.8978,中文行政地名与原名、邻近坐标交叉匹配,大石庙镇,4.05,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5636,Yuanzhou,原州区（宁夏回族自治区·固原市）,106.2748,36.0037,中文行政地名与原名、邻近坐标交叉匹配,原州区,1.88,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8041,Huyi,鄠邑区（陕西省·西安市）,108.6151,34.1057,中文行政地名与原名、邻近坐标交叉匹配,鄠邑区,1.09,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10643,Wanzai,万载县（江西省·宜春市）,114.4448,28.1114,中文行政地名与原名、邻近坐标交叉匹配,万载县,0.76,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5807,Changhong,长虹街道（黑龙江省·大兴安岭地区·加格达奇区）,124.0956,50.4307,中文行政地名与原名、邻近坐标交叉匹配,长虹街道,1.1,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8241,Dazu,大足区（重庆市）,105.7336,29.6896,中文行政地名与原名、邻近坐标交叉匹配,大足区,2.66,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9469,Shenxian,莘县（山东省·聊城市）,115.6729,36.2493,中文行政地名与原名、邻近坐标交叉匹配,莘县,1.12,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8575,Mile,弥勒市（云南省·红河哈尼族彝族自治州）,103.4313,24.4184,中文行政地名与原名、邻近坐标交叉匹配,弥勒市,0.99,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9763,Ningyang,宁阳县（山东省·泰安市）,116.7959,35.7628,中文行政地名与原名、邻近坐标交叉匹配,宁阳县,1.52,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8607,Hongtong,大槐树附近城市中心（山西·临汾）,111.6745,36.2536,附近地名描述，原名待核实,大槐树,1.33,https://www.geonames.org/1807981/
+4902,Lintao,临洮县（甘肃省·定西市）,103.8534,35.3779,中文行政地名与原名、邻近坐标交叉匹配,临洮县,2.75,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10209,Zijingshan,紫荆山街道（山东省·烟台市·蓬莱区）,120.7674,37.8129,中文行政地名与原名、邻近坐标交叉匹配,紫荆山街道,1.12,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8476,Weixin,威信县（云南省·昭通市）,105.0438,27.8485,中文行政地名与原名、邻近坐标交叉匹配,威信县,1.24,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7782,Anyue,安岳县（四川省·资阳市）,105.3551,30.1081,中文行政地名与原名、邻近坐标交叉匹配,安岳县,1.32,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9865,Anxiang,安乡县（湖南省·常德市）,112.1641,29.4167,中文行政地名与原名、邻近坐标交叉匹配,安乡县,1.3,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9079,Song County,嵩县（河南省·洛阳市）,112.096,34.1578,中文行政地名与原名、邻近坐标交叉匹配,嵩县,1.93,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11131,Nanfeng,南丰县（江西省·抚州市）,116.5153,27.2177,中文行政地名与原名、邻近坐标交叉匹配,南丰县,1.77,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10897,Jishui,吉水县（江西省·吉安市）,115.1312,27.2177,中文行政地名与原名、邻近坐标交叉匹配,吉水县,2.25,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10017,Fangcheng District,防城区（广西壮族自治区·防城港市）,108.3554,21.7631,中文行政地名与原名、邻近坐标交叉匹配,防城区,1.46,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10647,Guanyun,灌云县（江苏省·连云港市）,119.2598,34.2969,中文行政地名与原名、邻近坐标交叉匹配,灌云县,1.53,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11347,Luhe,陆河县（广东省·汕尾市）,115.6539,23.2845,中文行政地名与原名、邻近坐标交叉匹配,陆河县,2.88,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9785,Jinxiang,金乡县（山东省·济宁市）,116.2954,35.0635,中文行政地名与原名、邻近坐标交叉匹配,金乡县,2.33,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9507,Linyi,临邑县（山东省·德州市）,116.8525,37.1948,中文行政地名与原名、邻近坐标交叉匹配,临邑县,1.86,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11085,Danbei,丹北镇（江苏省·镇江市·丹阳市）,119.7851,32.09,中文行政地名与原名、邻近坐标交叉匹配,丹北镇,1.27,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9729,Xupu,溆浦县（湖南省·怀化市）,110.5917,27.9121,中文行政地名与原名、邻近坐标交叉匹配,溆浦县,0.99,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10733,Xiangshui,响水县（江苏省·盐城市）,119.5794,34.2013,中文行政地名与原名、邻近坐标交叉匹配,响水县,0.61,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6649,Xiqu District,西区（四川省·攀枝花市）,101.6364,26.6094,中文行政地名与原名、邻近坐标交叉匹配,西区,0.62,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9147,Wen,温县（河南省·焦作市）,113.0758,34.9326,中文行政地名与原名、邻近坐标交叉匹配,温县,1.8,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10895,Qujiang,曲江区（广东省·韶关市）,113.6177,24.6993,中文行政地名与原名、邻近坐标交叉匹配,曲江区,1.36,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11143,Heping,和平县（广东省·河源市）,114.9303,24.4478,中文行政地名与原名、邻近坐标交叉匹配,和平县,1.53,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9009,Ningjin,宁晋县（河北省·邢台市）,114.9163,37.6273,中文行政地名与原名、邻近坐标交叉匹配,宁晋县,0.84,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11561,Zhangpu,漳浦县（福建省·漳州市）,117.6077,24.1294,中文行政地名与原名、邻近坐标交叉匹配,漳浦县,1.45,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11654,Pingyang,平阳县（浙江省·温州市）,120.5593,27.6833,中文行政地名与原名、邻近坐标交叉匹配,平阳县,2.17,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11686,Pingtan,平潭县（福建省·福州市）,119.7896,25.5015,中文行政地名与原名、邻近坐标交叉匹配,平潭县,0.78,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7575,Weiyuan,威远县（四川省·内江市）,104.6601,29.5275,中文行政地名与原名、邻近坐标交叉匹配,威远县,1.55,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9957,Huarong,华容县（湖南省·岳阳市）,112.5611,29.5275,中文行政地名与原名、邻近坐标交叉匹配,华容县,1.64,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11341,Lvsigang,吕四港镇（江苏省·南通市·启东市）,121.5882,32.0641,中文行政地名与原名、邻近坐标交叉匹配,吕四港镇,1.99,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8034,Hunyuan,浑源县（山西省·大同市）,113.6931,39.7014,中文行政地名与原名、邻近坐标交叉匹配,浑源县,1.24,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10511,Xiushui,修水县（江西省·九江市）,114.5787,29.0291,中文行政地名与原名、邻近坐标交叉匹配,修水县,2.45,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8953,Zhaoxian,赵县（河北省·石家庄市）,114.7706,37.751,中文行政地名与原名、邻近坐标交叉匹配,赵县,1.6,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8633,Xinjiang,新绛县（山西省·运城市）,111.2199,35.614,中文行政地名与原名、邻近坐标交叉匹配,新绛县,1.42,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8765,Kaizhou,开州区（重庆市）,108.4129,31.1786,中文行政地名与原名、邻近坐标交叉匹配,开州区,1.84,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10287,Mule,木乐镇（广西壮族自治区·贵港市·桂平市）,110.3408,23.4224,中文行政地名与原名、邻近坐标交叉匹配,木乐镇,1.83,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10899,Fengcheng,丰城市（江西省·宜春市）,115.7819,28.1835,中文行政地名与原名、邻近坐标交叉匹配,丰城市,1.93,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11027,Xinlong,新龙镇（广东省·广州市·黄埔区）,113.6183,23.2929,中文行政地名与原名、邻近坐标交叉匹配,新龙镇,3.07,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9451,Nanzhang,南漳县（湖北省·襄阳市）,111.8422,31.7715,中文行政地名与原名、邻近坐标交叉匹配,南漳县,1.11,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8917,Yima,义马市（河南省·三门峡市）,111.854,34.7496,中文行政地名与原名、邻近坐标交叉匹配,义马市,2.45,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11065,Xinfeng,新丰县（广东省·韶关市）,114.2079,24.0624,中文行政地名与原名、邻近坐标交叉匹配,新丰县,0.67,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7873,Xuzhou,叙州区（四川省·宜宾市）,104.553,28.7144,中文行政地名与原名、邻近坐标交叉匹配,叙州区,2.41,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7485,Daying,大英县（四川省·遂宁市）,105.2442,30.5957,中文行政地名与原名、邻近坐标交叉匹配,大英县,0.57,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10509,Qichun County,蕲春县（湖北省·黄冈市）,115.4254,30.2448,中文行政地名与原名、邻近坐标交叉匹配,蕲春县,2.13,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9967,Liuzhuang,留庄镇（山东省·济宁市·微山县）,117.0155,35.0286,中文行政地名与原名、邻近坐标交叉匹配,留庄镇,6.71,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10731,Yangshan,阳山县（广东省·清远市）,112.636,24.4771,中文行政地名与原名、邻近坐标交叉匹配,阳山县,1.35,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9629,Quanpu,拳铺镇（山东省·济宁市·梁山县）,116.1313,35.719,中文行政地名与原名、邻近坐标交叉匹配,拳铺镇,0.98,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8893,Lucheng,潞城区（山西省·长治市）,113.217,36.3326,中文行政地名与原名、邻近坐标交叉匹配,潞城区,1.84,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9659,Shimen,石门县（湖南省·常德市）,111.4062,29.5958,中文行政地名与原名、邻近坐标交叉匹配,石门县,2.0,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6484,Shifang,皂角附近城市中心（四川）,104.1684,31.1271,附近地名描述，原名待核实,皂角,1.32,https://www.geonames.org/9640757/
+9613,Zhijiang,枝江市（湖北省·宜昌市）,111.7518,30.433,中文行政地名与原名、邻近坐标交叉匹配,枝江市,1.42,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9183,Jianping,建平县（辽宁省·朝阳市）,119.6448,41.393,中文行政地名与原名、邻近坐标交叉匹配,建平县,1.87,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10357,Dongfang,东方市（海南省·省直辖县级行政区划）,108.6471,19.1016,中文行政地名与原名、邻近坐标交叉匹配,东方市,1.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8223,Tongjiang County,通江县（四川省·巴中市）,107.2311,31.9178,中文行政地名与原名、邻近坐标交叉匹配,通江县,1.93,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10723,Shanggao,上高县（江西省·宜春市）,114.929,28.2471,中文行政地名与原名、邻近坐标交叉匹配,上高县,0.95,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9273,Longshan,龙山县（湖南省·湘西土家族苗族自治州）,109.4324,29.4679,中文行政地名与原名、邻近坐标交叉匹配,龙山县,1.79,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10623,Chaling,茶陵县（湖南省·株洲市）,113.5303,26.7867,中文行政地名与原名、邻近坐标交叉匹配,茶陵县,1.55,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8729,Luoping,罗平县（云南省·曲靖市）,104.3163,24.8923,中文行政地名与原名、邻近坐标交叉匹配,罗平县,0.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9883,Guangshui,广水市（湖北省·随州市）,113.8204,31.6167,中文行政地名与原名、邻近坐标交叉匹配,广水市,1.32,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11609,Luojiang,罗江街道（福建省·宁德市·福安市）,119.6623,26.9641,中文行政地名与原名、邻近坐标交叉匹配,罗江街道,2.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9973,Dawu,大悟县（湖北省·孝感市）,114.1238,31.5737,中文行政地名与原名、邻近坐标交叉匹配,大悟县,1.16,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9891,Yudong,玉洞街道（广西壮族自治区·南宁市·良庆区）,108.3495,22.7336,中文行政地名与原名、邻近坐标交叉匹配,玉洞街道,1.1,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8396,Weining,威宁彝族回族苗族自治县（贵州省·毕节市）,104.2667,26.8627,中文行政地名与原名、邻近坐标交叉匹配,威宁彝族回族苗族自治县,1.97,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10167,Huinan,辉南县（吉林省·通化市）,126.0392,42.6873,中文行政地名与原名、邻近坐标交叉匹配,辉南县,1.23,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8295,Chengcheng,澄城县（陕西省·渭南市）,109.94,35.177,中文行政地名与原名、邻近坐标交叉匹配,澄城县,2.18,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10689,Susong,宿松县（安徽省·安庆市）,116.1079,30.185,中文行政地名与原名、邻近坐标交叉匹配,宿松县,3.86,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11579,Qingtian,青田县（浙江省·丽水市）,120.2888,28.1411,中文行政地名与原名、邻近坐标交叉匹配,青田县,0.91,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10339,Fengtai,凤台县（安徽省·淮南市）,116.7123,32.711,中文行政地名与原名、邻近坐标交叉匹配,凤台县,0.67,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10855,Wuwei,无为市（安徽省·芜湖市）,117.8975,31.3202,中文行政地名与原名、邻近坐标交叉匹配,无为市,1.64,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9381,Guanxian,冠县（山东省·聊城市）,115.4687,36.4907,中文行政地名与原名、邻近坐标交叉匹配,冠县,1.73,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10981,Nanxiong,南雄市（广东省·韶关市）,114.3033,25.1191,中文行政地名与原名、邻近坐标交叉匹配,南雄市,1.61,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9195,Wuzhi,武陟县（河南省·焦作市）,113.4185,35.1071,中文行政地名与原名、邻近坐标交叉匹配,武陟县,0.93,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10931,Yongfeng,永丰县（江西省·吉安市）,115.4274,27.3277,中文行政地名与原名、邻近坐标交叉匹配,永丰县,2.01,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11023,Wengyuan,翁源县（广东省·韶关市）,114.1278,24.3556,中文行政地名与原名、邻近坐标交叉匹配,翁源县,0.88,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11401,Sha,沙县（福建省·三明市）,117.783,26.3985,中文行政地名与原名、邻近坐标交叉匹配,沙县,1.62,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+4729,Pingluo,平罗县（宁夏回族自治区·石嘴山市）,106.5339,38.9126,中文行政地名与原名、邻近坐标交叉匹配,平罗县,0.81,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11163,Guangde,广德市（安徽省·宣城市）,119.4336,30.887,中文行政地名与原名、邻近坐标交叉匹配,广德市,0.69,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10577,Mishan,密山镇（黑龙江省·鸡西市·密山市）,131.8788,45.5518,中文行政地名与原名、邻近坐标交叉匹配,密山镇,0.4,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11265,Pingyuan,平远县（广东省·梅州市）,115.8905,24.5735,中文行政地名与原名、邻近坐标交叉匹配,平远县,0.72,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10389,Ningyuan,宁远县（湖南省·永州市）,111.9395,25.5856,中文行政地名与原名、邻近坐标交叉匹配,宁远县,1.61,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10527,Yangxin,阳新县（湖北省·黄石市）,115.1907,29.8603,中文行政地名与原名、邻近坐标交叉匹配,阳新县,3.97,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11053,Wannian,万年县（江西省·上饶市）,117.0624,28.6974,中文行政地名与原名、邻近坐标交叉匹配,万年县,0.36,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8683,Wenxi,闻喜县（山西省·运城市）,111.2089,35.3517,中文行政地名与原名、邻近坐标交叉匹配,闻喜县,2.39,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9847,Luyi,鹿邑县（河南省·周口市）,115.4901,33.8799,中文行政地名与原名、邻近坐标交叉匹配,鹿邑县,1.42,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9625,Chenxi,辰溪县（湖南省·怀化市）,110.1877,28.0138,中文行政地名与原名、邻近坐标交叉匹配,辰溪县,0.3,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11299,Jiaoling,蕉岭县（广东省·梅州市）,116.1561,24.649,中文行政地名与原名、邻近坐标交叉匹配,蕉岭县,2.8,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+4869,Qingtongxia,青铜峡市（宁夏回族自治区·吴忠市）,106.0937,38.0253,中文行政地名与原名、邻近坐标交叉匹配,青铜峡市,0.77,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11421,Dabu,大埔县（广东省·梅州市）,116.6881,24.3597,中文行政地名与原名、邻近坐标交叉匹配,大埔县,1.53,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10491,Xiejiazhuang,朱柳村附近城市中心（山东·烟台）,121.4637,37.358,附近地名描述，原名待核实,朱柳村,0.44,https://www.geonames.org/12137176/
+7632,Chenggu,城固县（陕西省·汉中市）,107.3281,33.1519,中文行政地名与原名、邻近坐标交叉匹配,城固县,1.65,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7062,Zichang,齐家湾村附近城市中心（陕西·延安）,109.6747,37.1419,附近地名描述，原名待核实,齐家湾村,0.67,https://www.geonames.org/11136166/
+9875,Shishou,石首市（湖北省·荆州市）,112.4144,29.7238,中文行政地名与原名、邻近坐标交叉匹配,石首市,1.68,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10037,Xinshao,新邵县（湖南省·邵阳市）,111.4607,27.3108,中文行政地名与原名、邻近坐标交叉匹配,新邵县,1.85,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8873,Shizhu,石柱土家族自治县（重庆市）,108.1118,29.9884,中文行政地名与原名、邻近坐标交叉匹配,石柱土家族自治县,2.14,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9977,Xiping,西平镇（山东省·济宁市·微山县）,116.9097,34.8716,中文行政地名与原名、邻近坐标交叉匹配,西平镇,2.97,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7688,Jinghong,景洪市（云南省·西双版纳傣族自治州）,100.7932,22.0128,中文行政地名与原名、邻近坐标交叉匹配,景洪市,1.44,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+4934,Zhongning,中宁县（宁夏回族自治区·中卫市）,105.6732,37.4904,中文行政地名与原名、邻近坐标交叉匹配,中宁县,1.8,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11009,Nanling,南陵县（安徽省·芜湖市）,118.3236,30.9127,中文行政地名与原名、邻近坐标交叉匹配,南陵县,1.81,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10195,Jiawang,贾汪区（江苏省·徐州市）,117.4568,34.4317,中文行政地名与原名、邻近坐标交叉匹配,贾汪区,1.6,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5343,Ruili,瑞丽市（云南省·德宏傣族景颇族自治州）,97.8645,24.0079,中文行政地名与原名、邻近坐标交叉匹配,瑞丽市,1.67,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+4618,Yuanyi,园艺镇（宁夏回族自治区·石嘴山市·惠农区）,106.7598,39.2197,中文行政地名与原名、邻近坐标交叉匹配,园艺镇,1.49,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10119,Honghu,洪湖市（湖北省·荆州市）,113.4689,29.8219,中文行政地名与原名、邻近坐标交叉匹配,洪湖市,1.79,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8643,Nan'an,南岸区（重庆市）,106.6497,29.4934,中文行政地名与原名、邻近坐标交叉匹配,南岸区,2.09,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10317,Pingjiang,平江县（湖南省·岳阳市）,113.5882,28.6804,中文行政地名与原名、邻近坐标交叉匹配,平江县,3.02,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9707,Wenshang,汶上街道（山东省·济宁市·汶上县）,116.472,35.719,中文行政地名与原名、邻近坐标交叉匹配,汶上街道,2.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9923,Xiayi,夏邑县（河南省·商丘市）,116.1447,34.2273,中文行政地名与原名、邻近坐标交叉匹配,夏邑县,1.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10359,Zhentou,镇头镇（湖南省·长沙市·浏阳市）,113.335,28.0223,中文行政地名与原名、邻近坐标交叉匹配,镇头镇,1.13,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10149,Panlongcheng Economic Development Zone,姚家咀附近城市中心（湖北·武汉）,114.2508,30.7241,附近地名描述，原名待核实,姚家咀,1.32,https://www.geonames.org/7883400/
+10605,Wuning,武宁县（江西省·九江市）,115.0989,29.2548,中文行政地名与原名、邻近坐标交叉匹配,武宁县,1.18,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10557,Wuhe,五河县（安徽省·蚌埠市）,117.8685,33.1216,中文行政地名与原名、邻近坐标交叉匹配,五河县,2.16,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10519,Changfeng,李集附近城市中心（安徽·合肥）,117.161,32.4779,附近地名描述，原名待核实,李集,0.53,https://www.geonames.org/11507214/
+8779,Tang,唐县（河北省·保定市）,114.9537,38.7348,中文行政地名与原名、邻近坐标交叉匹配,唐县,3.77,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10771,Lingshui Li Autonomous County,陵水（海南·陵水）,110.0316,18.5276,原名与附近中文别名匹配,陵水,9.98,https://www.geonames.org/1803461/
+9071,Zhongxing Road,小云坡附近城市中心（贵州·贵阳）,106.7828,26.5588,附近地名描述，原名待核实,小云坡,1.2,https://www.geonames.org/10024893/
+5766,Qin'an,秦安县（甘肃省·天水市）,105.657,34.8716,中文行政地名与原名、邻近坐标交叉匹配,秦安县,2.36,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11133,Dingnan,定南县（江西省·赣州市）,115.021,24.7832,中文行政地名与原名、邻近坐标交叉匹配,定南县,1.55,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9569,Linghai,凌海市（辽宁省·锦州市）,121.352,41.1587,中文行政地名与原名、邻近坐标交叉匹配,凌海市,1.24,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10669,Huangmei County,黄梅镇（湖北省·黄冈市·黄梅县）,115.9293,30.0824,中文行政地名与原名、邻近坐标交叉匹配,黄梅镇,1.66,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8415,Lantian,蓝田县（陕西省·西安市）,109.3077,34.1578,中文行政地名与原名、邻近坐标交叉匹配,蓝田县,2.0,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10445,Pidong,淠东乡（安徽省·六安市·金安区）,116.534,31.978,中文行政地名与原名、邻近坐标交叉匹配,淠东乡,2.58,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9225,Qing,青县（河北省·沧州市）,116.8486,38.5838,中文行政地名与原名、邻近坐标交叉匹配,青县,3.35,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10393,Kuandian,宽甸满族自治县（辽宁省·丹东市）,124.7921,40.727,中文行政地名与原名、邻近坐标交叉匹配,宽甸满族自治县,1.18,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8969,Xinghua,兴化街道（黑龙江省·大庆市·龙凤区）,125.1925,46.4472,中文行政地名与原名、邻近坐标交叉匹配,兴化街道,1.06,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9379,Jia,郏县（河南省·平顶山市）,113.2232,33.9754,中文行政地名与原名、邻近坐标交叉匹配,郏县,0.4,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11627,Daishan County,岱山县（浙江省·舟山市）,122.205,30.2534,中文行政地名与原名、邻近坐标交叉匹配,岱山县,3.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11632,Luoyuan,罗源县（福建省·福州市）,119.5519,26.4997,中文行政地名与原名、邻近坐标交叉匹配,罗源县,0.65,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9741,Hechi,庆远附近城市中心（广西）,108.6389,24.4981,附近地名描述，原名待核实,庆远,0.2,https://www.geonames.org/12342126/
+6248,Xiangyun,祥云县（云南省·大理白族自治州）,100.5579,25.4805,中文行政地名与原名、邻近坐标交叉匹配,祥云县,1.04,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+4432,Wuyuan,五原县（内蒙古自治区·巴彦淖尔市）,108.2623,41.1047,中文行政地名与原名、邻近坐标交叉匹配,五原县,1.48,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10561,Lingao County,临高县（海南省·省直辖县级行政区划）,109.681,19.9165,中文行政地名与原名、邻近坐标交叉匹配,临高县,1.75,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8965,She,涉县（河北省·邯郸市）,113.6733,36.5698,中文行政地名与原名、邻近坐标交叉匹配,涉县,3.18,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9211,Xiaoguan,小关镇（河南省·郑州市·巩义市）,113.2236,34.7234,中文行政地名与原名、邻近坐标交叉匹配,小关镇,4.37,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+4084,Zhalainuo'er,扎赉诺尔区（内蒙古自治区·呼伦贝尔市）,117.7008,49.4666,中文行政地名与原名、邻近坐标交叉匹配,扎赉诺尔区,0.47,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9031,Lichuan,利川市（湖北省·恩施土家族苗族自治州）,108.9361,30.2919,中文行政地名与原名、邻近坐标交叉匹配,利川市,0.85,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9887,Sishui,泗水县（山东省·济宁市）,117.247,35.6665,中文行政地名与原名、邻近坐标交叉匹配,泗水县,1.05,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10633,Yunan,郁南县（广东省·云浮市）,111.5311,23.2428,中文行政地名与原名、邻近坐标交叉匹配,郁南县,1.11,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10653,Tianya District,天涯区（海南省·三亚市）,109.4387,18.3048,中文行政地名与原名、邻近坐标交叉匹配,天涯区,2.52,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10257,Yingshang,颍上县（安徽省·阜阳市）,116.2469,32.6506,中文行政地名与原名、邻近坐标交叉匹配,颍上县,1.81,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8217,Pucheng,蒲城县（陕西省·渭南市）,109.5916,34.9501,中文行政地名与原名、邻近坐标交叉匹配,蒲城县,1.25,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10329,Qixia,栖霞市（山东省·烟台市）,120.825,37.3006,中文行政地名与原名、邻近坐标交叉匹配,栖霞市,5.32,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9789,Taoyuan,桃源县（湖南省·常德市）,111.4708,28.8972,中文行政地名与原名、邻近坐标交叉匹配,桃源县,2.72,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9663,Hongjiang,洪江市（湖南省·怀化市）,109.8232,27.205,中文行政地名与原名、邻近坐标交叉匹配,洪江市,2.3,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9549,Dong'e,东阿县（山东省·聊城市）,116.2456,36.3502,中文行政地名与原名、邻近坐标交叉匹配,东阿县,1.3,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10525,Huanglong,青龙村附近城市中心（海南）,109.5307,19.9165,附近地名描述，原名待核实,青龙村,0.43,https://www.geonames.org/12503003/
+9039,Luanchuan,栾川乡（河南省·洛阳市·栾川县）,111.6163,33.7844,中文行政地名与原名、邻近坐标交叉匹配,栾川乡,0.77,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10711,Qianshan,潜山市（安徽省·安庆市）,116.5817,30.647,中文行政地名与原名、邻近坐标交叉匹配,潜山市,1.27,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9269,Qixian,淇县（河南省·鹤壁市）,114.1868,35.614,中文行政地名与原名、邻近坐标交叉匹配,淇县,2.98,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10133,Dong'an,东安县（湖南省·永州市）,111.3048,26.3985,中文行政地名与原名、邻近坐标交叉匹配,东安县,1.87,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9115,Gaolong,高龙镇（河南省·洛阳市·偃师市）,112.6634,34.6276,中文行政地名与原名、邻近坐标交叉匹配,高龙镇,5.22,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7382,Cangxi County,苍溪县（四川省·广元市）,105.9374,31.7457,中文行政地名与原名、邻近坐标交叉匹配,苍溪县,0.87,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5420,Tengchong,腾冲市（云南省·保山市）,98.4927,25.0099,中文行政地名与原名、邻近坐标交叉匹配,腾冲市,1.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10439,Yanxi,沿溪镇（湖南省·长沙市·浏阳市）,113.8609,28.3533,中文行政地名与原名、邻近坐标交叉匹配,沿溪镇,3.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9631,Minquan,民权县（河南省·商丘市）,115.1539,34.6494,中文行政地名与原名、邻近坐标交叉匹配,民权县,0.35,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11351,Jianyang,建阳区（福建省·南平市）,118.1121,27.3531,中文行政地名与原名、邻近坐标交叉匹配,建阳区,2.31,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8533,Luliang,陆良县（云南省·曲靖市）,103.6574,25.0309,中文行政地名与原名、邻近坐标交叉匹配,陆良县,1.7,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10531,Nuodong,糯垌镇（广西壮族自治区·梧州市·岑溪市）,111.0421,23.0173,中文行政地名与原名、邻近坐标交叉匹配,糯垌镇,4.6,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10701,Deqing,德庆县（广东省·肇庆市）,111.7831,23.1509,中文行政地名与原名、邻近坐标交叉匹配,德庆县,0.87,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10539,Lianxing,联星街道（湖南省·株洲市·攸县）,113.3432,27.0106,中文行政地名与原名、邻近坐标交叉匹配,联星街道,0.29,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8623,Linyi,临猗县（山西省·运城市）,110.7697,35.1421,中文行政地名与原名、邻近坐标交叉匹配,临猗县,1.28,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10181,Hannan District,汉南区（湖北省·武汉市）,114.0835,30.3304,中文行政地名与原名、邻近坐标交叉匹配,汉南区,1.9,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10247,Pubei,浦北县（广西壮族自治区·钦州市）,109.548,22.2585,中文行政地名与原名、邻近坐标交叉匹配,浦北县,2.67,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9003,Pengshui,彭水苗族土家族自治县（重庆市）,108.1619,29.2974,中文行政地名与原名、邻近坐标交叉匹配,彭水苗族土家族自治县,1.06,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9965,Longhui,隆回县（湖南省·邵阳市）,111.0291,27.1078,中文行政地名与原名、邻近坐标交叉匹配,隆回县,1.7,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11103,Yanwucun,水平附近城市中心（广东·东莞）,113.8931,22.8754,附近地名描述，原名待核实,水平,2.3,https://www.geonames.org/1913185/
+7467,Lezhi,乐至县（四川省·资阳市）,105.0157,30.2876,中文行政地名与原名、邻近坐标交叉匹配,乐至县,1.27,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11161,Puqian,埔前镇（广东省·河源市·源城区）,114.6062,23.5854,中文行政地名与原名、邻近坐标交叉匹配,埔前镇,1.9,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6529,Xinjin,新津区（四川省·成都市）,103.8002,30.4245,中文行政地名与原名、邻近坐标交叉匹配,新津区,1.88,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7992,Dongchuan,东川区（云南省·昆明市）,103.1859,26.0865,中文行政地名与原名、邻近坐标交叉匹配,东川区,0.9,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8443,Yuxian,蔚县（河北省·张家口市）,114.5888,39.8399,中文行政地名与原名、邻近坐标交叉匹配,蔚县,0.98,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10301,Luling,芦岭镇（安徽省·宿州市·埇桥区）,117.1824,33.5329,中文行政地名与原名、邻近坐标交叉匹配,芦岭镇,0.85,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11253,Chun'an County,淳安县（浙江省·杭州市）,119.0448,29.6043,中文行政地名与原名、邻近坐标交叉匹配,淳安县,1.23,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10767,Anyi,安义县（江西省·南昌市）,115.5633,28.8462,中文行政地名与原名、邻近坐标交叉匹配,安义县,0.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8761,Xiyang,昔阳县（山西省·晋中市）,113.6974,37.6008,中文行政地名与原名、邻近坐标交叉匹配,昔阳县,2.38,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9067,Shengzhou City,深州附近城市中心（河北·衡水）,115.5586,38.0076,附近地名描述，原名待核实,深州,0.34,https://www.geonames.org/1795578/
+9339,Xiushan,秀山土家族苗族自治县（重庆市）,108.9907,28.4382,中文行政地名与原名、邻近坐标交叉匹配,秀山土家族苗族自治县,2.81,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11097,Longmen,龙门县（广东省·惠州市）,114.2566,23.7276,中文行政地名与原名、邻近坐标交叉匹配,龙门县,0.85,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10431,Jihongtan,棘洪滩街道（山东省·青岛市·城阳区）,120.2683,36.3502,中文行政地名与原名、邻近坐标交叉匹配,棘洪滩街道,1.41,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9945,Dongxing,东兴市（广西壮族自治区·防城港市）,107.9718,21.5552,中文行政地名与原名、邻近坐标交叉匹配,东兴市,0.61,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8301,Jiangchuan,江川区（云南省·玉溪市）,102.7495,24.3137,中文行政地名与原名、邻近坐标交叉匹配,江川区,2.52,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7557,Shanyin,山阴县（山西省·朔州市）,112.8227,39.5273,中文行政地名与原名、邻近坐标交叉匹配,山阴县,0.75,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8829,Jinsha,金沙县（贵州省·毕节市）,106.227,27.4631,中文行政地名与原名、邻近坐标交叉匹配,金沙县,0.26,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7985,Yiliang,彝良县（云南省·昭通市）,104.0463,27.6282,中文行政地名与原名、邻近坐标交叉匹配,彝良县,0.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6145,Binchuan,宾川县（云南省·大理白族自治州）,100.5796,25.817,中文行政地名与原名、邻近坐标交叉匹配,宾川县,2.03,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8449,Lingqiu,灵丘县（山西省·大同市）,114.2233,39.4471,中文行政地名与原名、邻近坐标交叉匹配,灵丘县,1.56,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9893,Dawang,大王镇（山东省·东营市·广饶县）,118.5145,36.9965,中文行政地名与原名、邻近坐标交叉匹配,大王镇,2.02,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8306,Wusheng,武胜县（四川省·广安市）,106.2963,30.3475,中文行政地名与原名、邻近坐标交叉匹配,武胜县,1.07,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9307,Gucheng,故城县（河北省·衡水市）,115.9595,37.3536,中文行政地名与原名、邻近坐标交叉匹配,故城县,1.16,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7217,Suide,绥德县（陕西省·榆林市）,110.2526,37.5036,中文行政地名与原名、邻近坐标交叉匹配,绥德县,1.6,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7740,Xichong,西充县（四川省·南充市）,105.8866,30.9984,中文行政地名与原名、邻近坐标交叉匹配,西充县,2.02,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5867,Wudu,陇南市附近城市中心（甘粛·陇南）,104.9195,33.3943,附近地名描述，原名待核实,陇南市,0.46,https://www.geonames.org/11778484/
+9545,Chenwang,陈王街道（山东省·菏泽市·鄄城县）,115.5237,35.5615,中文行政地名与原名、邻近坐标交叉匹配,陈王街道,3.63,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7476,Qiaojia,巧家县（云南省·昭通市）,102.9301,26.9134,中文行政地名与原名、邻近坐标交叉匹配,巧家县,0.65,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7285,Qianwei,犍为县（四川省·乐山市）,103.9487,29.2037,中文行政地名与原名、邻近坐标交叉匹配,犍为县,1.34,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10487,Yingshan County,英山县（湖北省·黄冈市）,115.6708,30.7327,中文行政地名与原名、邻近坐标交叉匹配,英山县,1.86,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9989,Xiaochang,孝昌县（湖北省·孝感市）,113.976,31.2473,中文行政地名与原名、邻近坐标交叉匹配,孝昌县,3.31,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7351,Lin,临县（山西省·吕梁市）,110.9875,37.9633,中文行政地名与原名、邻近坐标交叉匹配,临县,1.17,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8689,Ruicheng,芮城县（山西省·运城市）,110.6777,34.6973,中文行政地名与原名、邻近坐标交叉匹配,芮城县,2.11,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8641,Luxi,泸西县（云南省·红河哈尼族彝族自治州）,103.7568,24.5484,中文行政地名与原名、邻近坐标交叉匹配,泸西县,1.96,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10391,Shouxian,寿县（安徽省·淮南市）,116.7776,32.5729,中文行政地名与原名、邻近坐标交叉匹配,寿县,2.91,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11139,Guangchang,广昌县（江西省·抚州市）,116.3242,26.8458,中文行政地名与原名、邻近坐标交叉匹配,广昌县,1.85,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10185,Shuangfeng,双峰县（湖南省·娄底市）,112.1899,27.4631,中文行政地名与原名、邻近坐标交叉匹配,双峰县,0.83,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6346,Mianzhu,绵竹市（四川省·德阳市）,104.2061,31.3503,中文行政地名与原名、邻近坐标交叉匹配,绵竹市,2.17,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10951,Shixing,始兴县（广东省·韶关市）,114.0631,24.9511,中文行政地名与原名、邻近坐标交叉匹配,始兴县,1.0,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8139,Peng'an,蓬安县（四川省·南充市）,106.4149,31.0242,中文行政地名与原名、邻近坐标交叉匹配,蓬安县,1.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7296,Pinglu,平鲁区（山西省·朔州市）,112.2802,39.5184,中文行政地名与原名、邻近坐标交叉匹配,平鲁区,1.32,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8491,Qi,祁县（山西省·晋中市）,112.3262,37.3624,中文行政地名与原名、邻近坐标交叉匹配,祁县,1.45,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9897,Dengta,灯塔市（辽宁省·辽阳市）,123.3322,41.4291,中文行政地名与原名、邻近坐标交叉匹配,灯塔市,1.17,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8767,Quyang,曲阳县（河北省·保定市）,114.7215,38.6194,中文行政地名与原名、邻近坐标交叉匹配,曲阳县,2.79,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8611,Yu,盂县（山西省·阳泉市）,113.4202,38.0873,中文行政地名与原名、邻近坐标交叉匹配,盂县,0.54,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11041,Jing,泾县（安徽省·宣城市）,118.416,30.6899,中文行政地名与原名、邻近坐标交叉匹配,泾县,1.13,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9799,Anhua,安化县（湖南省·益阳市）,111.2209,28.3787,中文行政地名与原名、邻近坐标交叉匹配,安化县,0.2,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7726,Pengxi,蓬溪县（四川省·遂宁市）,105.706,30.7755,中文行政地名与原名、邻近坐标交叉匹配,蓬溪县,1.49,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10373,Huanren,桓仁满族自治县（辽宁省·本溪市）,125.3551,41.2758,中文行政地名与原名、邻近坐标交叉匹配,桓仁满族自治县,1.09,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8247,Lu,泸县（四川省·泸州市）,105.3651,29.1526,中文行政地名与原名、邻近坐标交叉匹配,泸县,2.33,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+2595,51 farm of 12th division,五一农场四队附近城市中心（新疆·乌鲁木齐市）,87.3864,43.9688,附近地名描述，原名待核实,五一农场四队,0.87,https://www.geonames.org/12039442/
+10263,Shepo,社坡镇（广西壮族自治区·贵港市·桂平市）,110.2038,23.4015,中文行政地名与原名、邻近坐标交叉匹配,社坡镇,2.6,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9743,Liaozhong,辽中区（辽宁省·沈阳市）,122.7363,41.5103,中文行政地名与原名、邻近坐标交叉匹配,辽中区,3.33,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11183,Lichuan,黎川县（江西省·抚州市）,116.9028,27.2854,中文行政地名与原名、邻近坐标交叉匹配,黎川县,1.2,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9581,Zhuangzhai,庄寨镇（山东省·菏泽市·曹县）,115.2064,35.0199,中文行政地名与原名、邻近坐标交叉匹配,庄寨镇,0.66,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9463,Ye,叶县（河南省·平顶山市）,113.3607,33.6196,中文行政地名与原名、邻近坐标交叉匹配,叶县,1.46,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9057,Ningcheng,宁城县（内蒙古自治区·赤峰市）,119.3188,41.5915,中文行政地名与原名、邻近坐标交叉匹配,宁城县,2.82,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9403,Xuedian,薛店镇（河南省·郑州市·新郑市）,113.8167,34.5144,中文行政地名与原名、邻近坐标交叉匹配,薛店镇,1.65,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9357,Yetouzi,安家窑屯附近城市中心（吉林·松原）,123.9478,44.2254,附近地名描述，原名待核实,安家窑屯,1.07,https://www.geonames.org/10906486/
+10959,Dayu,大余县（江西省·赣州市）,114.3562,25.4006,中文行政地名与原名、邻近坐标交叉匹配,大余县,1.45,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11684,Songmen,松门镇（浙江省·台州市·温岭市）,121.5871,28.3448,中文行政地名与原名、邻近坐标交叉匹配,松门镇,1.42,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11605,Minhou,闽侯县（福建省·福州市）,119.1546,26.1455,中文行政地名与原名、邻近坐标交叉匹配,闽侯县,1.99,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11149,Anyuan,安远县（江西省·赣州市）,115.3851,25.1275,中文行政地名与原名、邻近坐标交叉匹配,安远县,2.3,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8985,Guangnan,广南县（云南省·文山壮族苗族自治州）,105.0527,24.054,中文行政地名与原名、邻近坐标交叉匹配,广南县,0.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8993,Qingzhen,清镇市（贵州省·贵阳市）,106.4776,26.5672,中文行政地名与原名、邻近坐标交叉匹配,清镇市,0.58,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11383,Lingpu,前孔附近城市中心（浙江·杭州）,120.2446,30.0525,附近地名描述，原名待核实,前孔,0.64,https://www.geonames.org/11799699/
+10745,Huaining,怀宁县（安徽省·安庆市）,116.8179,30.7498,中文行政地名与原名、邻近坐标交叉匹配,怀宁县,2.13,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10387,Erdaojiang,二道江区（吉林省·通化市）,126.0401,41.7992,中文行政地名与原名、邻近坐标交叉匹配,二道江区,2.28,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10271,Tongcheng,通城县（湖北省·咸宁市）,113.8123,29.2548,中文行政地名与原名、邻近坐标交叉匹配,通城县,1.18,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11658,Yongning,永宁镇（福建省·泉州市·石狮市）,118.6843,24.6909,中文行政地名与原名、邻近坐标交叉匹配,永宁镇,2.39,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9473,Sheqi,社旗县（河南省·南阳市）,112.9275,33.0567,中文行政地名与原名、邻近坐标交叉匹配,社旗县,2.59,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10877,Xingan,新干县（江西省·吉安市）,115.3974,27.7595,中文行政地名与原名、邻近坐标交叉匹配,新干县,1.54,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9465,Chihu,赤虎街道（河南省·南阳市·宛城区）,112.6085,32.6678,中文行政地名与原名、邻近坐标交叉匹配,赤虎街道,2.69,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10443,Teng,藤县（广西壮族自治区·梧州市）,110.9167,23.3765,中文行政地名与原名、邻近坐标交叉匹配,藤县,0.7,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9209,Linzhang,临漳县（河北省·邯郸市）,114.6033,36.3326,中文行政地名与原名、邻近坐标交叉匹配,临漳县,2.26,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8321,Shiping,石屏县（云南省·红河哈尼族彝族自治州）,102.4871,23.7192,中文行政地名与原名、邻近坐标交叉匹配,石屏县,1.76,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10495,Sixian,泗县（安徽省·宿州市）,117.8867,33.4809,中文行政地名与原名、邻近坐标交叉匹配,泗县,2.9,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9947,Loushan,赵园社区附近城市中心（河南·信阳）,114.5153,32.202,附近地名描述，原名待核实,赵园社区,0.27,https://www.geonames.org/13678970/
+11087,Lianping,连平县（广东省·河源市）,114.4919,24.3639,中文行政地名与原名、邻近坐标交叉匹配,连平县,1.37,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8731,Dafang,大方县（贵州省·毕节市）,105.6042,27.1458,中文行政地名与原名、邻近坐标交叉匹配,大方县,1.42,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9257,Harqin Zuoyi,北村附近城市中心（辽宁·朝阳）,119.738,41.1317,附近地名描述，原名待核实,北村,0.99,https://www.geonames.org/11870633/
+10013,Xinning,新宁县（湖南省·邵阳市）,110.8493,26.4406,中文行政地名与原名、邻近坐标交叉匹配,新宁县,1.42,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8871,Zhangzi,长子县（山西省·长治市）,112.8824,36.1133,中文行政地名与原名、邻近坐标交叉匹配,长子县,1.65,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6362,Yun,云县（云南省·临沧市）,100.1343,24.4436,中文行政地名与原名、邻近坐标交叉匹配,云县,0.49,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9567,Yidu,陆城附近城市中心（湖北）,111.445,30.386,附近地名描述，原名待核实,陆城,0.52,https://www.geonames.org/8594149/
+9643,Sui,睢县（河南省·商丘市）,115.0694,34.4274,中文行政地名与原名、邻近坐标交叉匹配,睢县,2.82,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9483,Yixian,义县（辽宁省·锦州市）,121.2407,41.5283,中文行政地名与原名、邻近坐标交叉匹配,义县,1.25,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10983,Tangjiang,唐江镇（江西省·赣州市·南康区）,114.7294,25.796,中文行政地名与原名、邻近坐标交叉匹配,唐江镇,1.82,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9363,Jianchang,建昌镇（辽宁省·葫芦岛市·建昌县）,119.8088,40.8124,中文行政地名与原名、邻近坐标交叉匹配,建昌镇,1.28,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9711,Anjiang,安江镇（湖南省·怀化市·洪江市）,110.1401,27.3192,中文行政地名与原名、邻近坐标交叉匹配,安江镇,1.54,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8775,Yuanqu,垣曲县（山西省·运城市）,111.6619,35.2992,中文行政地名与原名、邻近坐标交叉匹配,垣曲县,1.4,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6314,Longxian,陇县（陕西省·宝鸡市）,106.8556,34.889,中文行政地名与原名、邻近坐标交叉匹配,陇县,1.75,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11193,Shicheng,石城县（江西省·赣州市）,116.3337,26.3268,中文行政地名与原名、邻近坐标交叉匹配,石城县,2.07,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9491,Xiangfu,祥符区（河南省·开封市）,114.4406,34.7496,中文行政地名与原名、邻近坐标交叉匹配,祥符区,1.59,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9817,Yucheng,虞城县（河南省·商丘市）,115.832,34.3926,中文行政地名与原名、邻近坐标交叉匹配,虞城县,1.43,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10667,Chengmai County,澄迈县（海南省·省直辖县级行政区划）,110.0054,19.7302,中文行政地名与原名、邻近坐标交叉匹配,澄迈县,1.79,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11461,Wuyi County,武义县（浙江省·金华市）,119.8252,28.9142,中文行政地名与原名、邻近坐标交叉匹配,武义县,1.79,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8657,Haizijie,海子街镇（贵州省·毕节市·七星关区）,105.356,27.3531,中文行政地名与原名、邻近坐标交叉匹配,海子街镇,4.37,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7548,Qianxian,乾县（陕西省·咸阳市）,108.2526,34.5275,中文行政地名与原名、邻近坐标交叉匹配,乾县,0.98,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10031,Tongjiang,同江市（黑龙江省·佳木斯市）,132.5195,47.6528,中文行政地名与原名、邻近坐标交叉匹配,同江市,0.56,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11664,Yishan,宜山镇（浙江省·温州市·苍南县）,120.5318,27.5012,中文行政地名与原名、邻近坐标交叉匹配,宜山镇,2.79,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10841,Donggou,东沟镇（江苏省·盐城市·阜宁县）,119.6139,33.5936,中文行政地名与原名、邻近坐标交叉匹配,东沟镇,3.0,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10947,Shangyou,上犹县（江西省·赣州市）,114.5403,25.8002,中文行政地名与原名、邻近坐标交叉匹配,上犹县,2.12,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11441,Longquan,龙泉市（浙江省·丽水市）,119.131,28.0732,中文行政地名与原名、邻近坐标交叉匹配,龙泉市,1.9,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8563,Sanchahe,三岔河镇（云南省·曲靖市·陆良县）,103.7595,25.0435,中文行政地名与原名、邻近坐标交叉匹配,三岔河镇,2.08,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10999,Le'an,乐安县（江西省·抚州市）,115.8315,27.4208,中文行政地名与原名、邻近坐标交叉匹配,乐安县,1.59,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9885,Laobian,老边街道（辽宁省·营口市·老边区）,122.3888,40.6731,中文行政地名与原名、邻近坐标交叉匹配,老边街道,1.35,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+4242,Alxa Left Banner,布古图附近城市中心（内蒙古）,105.7081,38.8459,附近地名描述，原名待核实,布古图,2.53,https://www.geonames.org/8648749/
+8625,Fuyuan,富源县（云南省·曲靖市）,104.2576,25.6782,中文行政地名与原名、邻近坐标交叉匹配,富源县,0.45,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+2083,Yilan City,宜兰市（台湾省·宜兰市）,121.7479,24.7497,原名与附近中文别名匹配,宜兰市,0.91,https://www.geonames.org/11696362/
+10109,Benxi Manchu Autonomous County,小市附近城市中心（辽宁·本溪）,124.1241,41.3029,附近地名描述，原名待核实,小市,0.7,https://www.geonames.org/2033934/
+7680,Liquan,礼泉县（陕西省·咸阳市）,108.4233,34.4883,中文行政地名与原名、邻近坐标交叉匹配,礼泉县,0.77,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8705,Xishui,习水县（贵州省·遵义市）,106.2048,28.3193,中文行政地名与原名、邻近坐标交叉匹配,习水县,2.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8733,Nayong,纳雍县（贵州省·毕节市）,105.3852,26.7782,中文行政地名与原名、邻近坐标交叉匹配,纳雍县,0.75,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8539,Chishui,赤水市（贵州省·遵义市）,105.6932,28.5996,中文行政地名与原名、邻近坐标交叉匹配,赤水市,1.08,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10935,Dangtu,当涂县（安徽省·马鞍山市）,118.4915,31.5651,中文行政地名与原名、邻近坐标交叉匹配,当涂县,1.79,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5120,Tongxin,同心县（宁夏回族自治区·吴忠市）,105.9127,36.9833,中文行政地名与原名、邻近坐标交叉匹配,同心县,0.78,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6814,Pengshan,彭山区（四川省·眉山市）,103.8723,30.2021,中文行政地名与原名、邻近坐标交叉匹配,彭山区,0.79,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8566,Jishan,稷山县（山西省·运城市）,110.9798,35.6052,中文行政地名与原名、邻近坐标交叉匹配,稷山县,1.04,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11503,Yunhe County,云和县（浙江省·丽水市）,119.5583,28.0986,中文行政地名与原名、邻近坐标交叉匹配,云和县,3.29,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8747,Jingxing Mining,皇冠苑附近城市中心（河北·石家庄）,114.0513,38.0695,附近地名描述，原名待核实,皇冠苑,0.22,https://www.geonames.org/12785611/
+7908,Mojiang Hani Autonomous County,东沟附近城市中心（云南·思茅）,101.6826,23.4266,附近地名描述，原名待核实,东沟,1.62,https://www.geonames.org/9931746/
+9065,Meitan,湄潭县（贵州省·遵义市）,107.4657,27.7595,中文行政地名与原名、邻近坐标交叉匹配,湄潭县,0.88,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5613,Tumed Right Banner,土默特附近城市中心（内蒙古·土默特）,110.5235,40.5654,附近地名描述，原名待核实,土默特,1.1,https://www.geonames.org/2034342/
+10607,Linwu,临武县（湖南省·郴州市）,112.5616,25.2829,中文行政地名与原名、邻近坐标交叉匹配,临武县,0.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9713,Jingzhou,靖州苗族侗族自治县（湖南省·怀化市）,109.6846,26.5756,中文行政地名与原名、邻近坐标交叉匹配,靖州苗族侗族自治县,1.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10685,Yizhang,宜章县（湖南省·郴州市）,112.9434,25.3922,中文行政地名与原名、邻近坐标交叉匹配,宜章县,1.93,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9537,Shouzhang,寿张镇（山东省·聊城市·阳谷县）,115.8563,35.9905,中文行政地名与原名、邻近坐标交叉匹配,寿张镇,4.08,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7307,Liqu,李渠镇（陕西省·延安市·宝塔区）,109.64,36.6753,中文行政地名与原名、邻近坐标交叉匹配,李渠镇,1.72,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8675,Panzhou,盘州市（贵州省·六盘水市）,104.475,25.716,中文行政地名与原名、邻近坐标交叉匹配,盘州市,0.36,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+3635,Datong,大通回族土族自治县（青海省·西宁市）,101.6737,36.9481,中文行政地名与原名、邻近坐标交叉匹配,大通回族土族自治县,2.4,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10803,Wangjiang,望江县（安徽省·安庆市）,116.6973,30.1252,中文行政地名与原名、邻近坐标交叉匹配,望江县,0.62,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+4125,Hanggin Rear Banner,光荣附近城市中心（内蒙古）,107.1382,40.8888,附近地名描述，原名待核实,光荣,3.26,https://www.geonames.org/8649049/
+9669,Fanjiatun,范家屯镇（吉林省·长春市·公主岭市）,125.0853,43.708,中文行政地名与原名、邻近坐标交叉匹配,范家屯镇,2.24,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10943,Qinnan,秦南镇（江苏省·盐城市·盐都区）,119.9151,33.2557,中文行政地名与原名、邻近坐标交叉匹配,秦南镇,1.29,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8955,Huguan,壶关县（山西省·长治市）,113.2008,36.1001,中文行政地名与原名、邻近坐标交叉匹配,壶关县,2.63,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8977,Xiongxian,雄县（河北省·保定市）,116.1073,38.9927,中文行政地名与原名、邻近坐标交叉匹配,雄县,1.04,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+1014,Emin/Dörbiljin,郊区附近城市中心（黑龙江）,83.6266,46.531,附近地名描述，原名待核实,郊区,0.45,https://www.geonames.org/8548876/
+7704,Zhouzhi,周至县（陕西省·西安市）,108.2206,34.1665,中文行政地名与原名、邻近坐标交叉匹配,周至县,0.79,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8545,Taigu,太谷区（山西省·晋中市）,112.5567,37.4242,中文行政地名与原名、邻近坐标交叉匹配,太谷区,0.36,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8935,Luoning County,洛宁县（河南省·洛阳市）,111.6562,34.3926,中文行政地名与原名、邻近坐标交叉匹配,洛宁县,0.41,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7609,Yanggao,阳高县（山西省·大同市）,113.742,40.3636,中文行政地名与原名、邻近坐标交叉匹配,阳高县,1.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10485,Huangchuan,黄川镇（江苏省·连云港市·东海县）,118.9288,34.7147,中文行政地名与原名、邻近坐标交叉匹配,黄川镇,0.22,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9053,Kaiyang,开阳县（贵州省·贵阳市）,106.9673,27.0571,中文行政地名与原名、邻近坐标交叉匹配,开阳县,0.84,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9077,Zuogezhuang,左各庄镇（河北省·廊坊市·文安县）,116.6332,39.0105,中文行政地名与原名、邻近坐标交叉匹配,左各庄镇,0.1,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8835,Xiangyuan,襄垣县（山西省·长治市）,113.0371,36.5303,中文行政地名与原名、邻近坐标交叉匹配,襄垣县,2.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8121,Gong,珙县（四川省·宜宾市）,104.709,28.4594,中文行政地名与原名、邻近坐标交叉匹配,珙县,1.8,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8769,Xingtang,行唐县（河北省·石家庄市）,114.536,38.433,中文行政地名与原名、邻近坐标交叉匹配,行唐县,2.41,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10827,Wenchengzhen,文城镇（海南省·省直辖县级行政区划·文昌市）,110.7516,19.6102,中文行政地名与原名、邻近坐标交叉匹配,文城镇,1.44,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8757,Pinglu,平陆县（山西省·运城市）,111.2004,34.8367,中文行政地名与原名、邻近坐标交叉匹配,平陆县,2.22,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10313,Guanhu,官湖镇（江苏省·徐州市·邳州市）,118.0003,34.4361,中文行政地名与原名、邻近坐标交叉匹配,官湖镇,1.54,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10515,Hejie,贺街镇（广西壮族自治区·贺州市·八步区）,111.6612,24.3388,中文行政地名与原名、邻近坐标交叉匹配,贺街镇,0.82,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7530,Lufeng,禄丰县（云南省·楚雄彝族自治州）,102.0775,25.1443,中文行政地名与原名、邻近坐标交叉匹配,禄丰县,1.52,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10033,Changle,昌乐县（山东省·潍坊市）,118.833,36.7105,中文行政地名与原名、邻近坐标交叉匹配,昌乐县,0.42,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7458,Nanzheng,南郑区（陕西省·汉中市）,106.9327,33.0048,中文行政地名与原名、邻近坐标交叉匹配,南郑区,0.91,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6574,Hequ,河曲县（山西省·忻州市）,111.1442,39.3846,中文行政地名与原名、邻近坐标交叉匹配,河曲县,0.68,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8527,Wanyuan,万源市（四川省·达州市）,108.0358,32.0814,中文行政地名与原名、邻近坐标交叉匹配,万源市,0.86,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8596,Shouyang,寿阳县（山西省·晋中市）,113.1687,37.8925,中文行政地名与原名、邻近坐标交叉匹配,寿阳县,1.62,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10595,Fengkai,封开县（广东省·肇庆市）,111.5018,23.4391,中文行政地名与原名、邻近坐标交叉匹配,封开县,2.0,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8381,Jalaid,扎赉特旗附近城市中心（内蒙古·兴安）,122.8911,46.7267,附近地名描述，原名待核实,扎赉特旗,4.38,https://www.geonames.org/2036602/
+10717,Tunchang County,屯昌县（海南省·省直辖县级行政区划）,110.0984,19.3745,中文行政地名与原名、邻近坐标交叉匹配,屯昌县,2.18,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11049,Quannan,全南县（江西省·赣州市）,114.531,24.7413,中文行政地名与原名、邻近坐标交叉匹配,全南县,0.95,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9189,Yahongqiao,鸦鸿桥镇（河北省·唐山市·玉田县）,117.8461,39.7416,中文行政地名与原名、邻近坐标交叉匹配,鸦鸿桥镇,2.9,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11640,Mawei,快洲村附近城市中心（福建·三山）,119.4052,26.0276,附近地名描述，原名待核实,快洲村,0.17,https://www.geonames.org/12259080/
+8461,qīngjiàn jiēdào,南方平村附近城市中心（山西·运城）,110.7094,35.6665,附近地名描述，原名待核实,南方平村,2.13,https://www.geonames.org/11425505/
+7880,Zhongyang,中阳县（山西省·吕梁市）,111.1789,37.3536,中文行政地名与原名、邻近坐标交叉匹配,中阳县,1.19,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10475,Jingang,金刚镇（湖南省·长沙市·浏阳市）,113.716,27.9375,中文行政地名与原名、邻近坐标交叉匹配,金刚镇,2.94,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8851,Xingren,兴仁市（贵州省·黔西南布依族苗族自治州）,105.191,25.4384,中文行政地名与原名、邻近坐标交叉匹配,兴仁市,0.32,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10637,Damo New Village,下严坡附近城市中心（广东·肇庆）,111.8305,23.7527,附近地名描述，原名待核实,下严坡,0.97,https://www.geonames.org/6928924/
+9621,Shiheng,石横镇（山东省·泰安市·肥城市）,116.5256,36.2098,中文行政地名与原名、邻近坐标交叉匹配,石横镇,0.53,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7803,Ludian,鲁甸县（云南省·昭通市）,103.5504,27.1923,中文行政地名与原名、邻近坐标交叉匹配,鲁甸县,1.39,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9135,Xingbieying,行别营乡（河北省·沧州市·河间市）,116.254,38.4152,中文行政地名与原名、邻近坐标交叉匹配,行别营乡,2.68,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+4836,Yongning,永宁县（宁夏回族自治区·银川市）,106.2521,38.2822,中文行政地名与原名、邻近坐标交叉匹配,永宁县,0.66,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9681,Binbei,滨北街道（山东省·滨州市·滨城区）,117.9852,37.4771,中文行政地名与原名、邻近坐标交叉匹配,滨北街道,0.98,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9471,Nanpu,南蒲街道（河南省·新乡市·长垣市）,114.6995,35.1246,中文行政地名与原名、邻近坐标交叉匹配,南蒲街道,4.12,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9099,Fengfeng,峰峰镇（河北省·邯郸市·峰峰矿区）,114.213,36.4732,中文行政地名与原名、邻近坐标交叉匹配,峰峰镇,1.78,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10201,Wangcheng,望城区（湖南省·长沙市）,112.8136,28.3618,中文行政地名与原名、邻近坐标交叉匹配,望城区,1.23,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11525,WenJiancun,下一灶村附近城市中心（浙江·宁波）,121.3355,30.2876,附近地名描述，原名待核实,下一灶村,0.77,https://www.geonames.org/1898870/
+2459,Keriya,木尕拉附近城市中心（新疆·和田）,81.6736,36.8689,附近地名描述，原名待核实,木尕拉,1.79,https://www.geonames.org/13673512/
+8079,Fuping County,富平县（陕西省·渭南市）,109.1829,34.7496,中文行政地名与原名、邻近坐标交叉匹配,富平县,0.91,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8721,Jinping,金平苗族瑶族傣族自治县（云南省·红河哈尼族彝族自治州）,103.2279,22.7836,中文行政地名与原名、邻近坐标交叉匹配,金平苗族瑶族傣族自治县,0.52,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9331,Lvjiatuo,后殷各庄村附近城市中心（河北·唐山）,118.3919,39.6702,附近地名描述，原名待核实,后殷各庄村,1.12,https://www.geonames.org/12941613/
+10775,Anfu County,安福县（江西省·吉安市）,114.6147,27.3912,中文行政地名与原名、邻近坐标交叉匹配,安福县,1.46,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7733,Nanjiang County,南江县（四川省·巴中市）,106.8387,32.3572,中文行政地名与原名、邻近坐标交叉匹配,南江县,0.65,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9871,Teng'ao,腾鳌镇（辽宁省·鞍山市·海城市）,122.8223,41.0777,中文行政地名与原名、邻近坐标交叉匹配,腾鳌镇,0.82,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11089,Jinwan,金湾区（广东省·珠海市）,113.3624,22.1419,中文行政地名与原名、邻近坐标交叉匹配,金湾区,1.4,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8679,Luonan,洛南县（陕西省·商洛市）,110.1377,34.0883,中文行政地名与原名、邻近坐标交叉匹配,洛南县,1.82,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+2152,Karakash,依甫巴扎社区附近城市中心（新疆·和田）,79.7419,37.2786,附近地名描述，原名待核实,依甫巴扎社区,0.51,https://www.geonames.org/12258169/
+6754,Jiajiang,夹江县（四川省·乐山市）,103.5811,29.7451,中文行政地名与原名、邻近坐标交叉匹配,夹江县,0.3,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10315,Huoqiu,霍邱县（安徽省·六安市）,116.2686,32.3399,中文行政地名与原名、邻近坐标交叉匹配,霍邱县,2.62,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9515,Dongming,东明县（山东省·菏泽市）,115.1004,35.2905,中文行政地名与原名、邻近坐标交叉匹配,东明县,1.58,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7494,Suijiang,绥江县（云南省·昭通市）,103.9628,28.5996,中文行政地名与原名、邻近坐标交叉匹配,绥江县,0.55,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10473,Mashan,马山街道（山东省·烟台市·烟台高新技术产业开发区）,121.5051,37.433,中文行政地名与原名、邻近坐标交叉匹配,马山街道,3.06,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10265,Xingye,兴业县（广西壮族自治区·玉林市）,109.8904,22.7419,中文行政地名与原名、邻近坐标交叉匹配,兴业县,0.91,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10083,Qingyuan,清原镇（辽宁省·抚顺市·清原满族自治县）,124.9213,42.0932,中文行政地名与原名、邻近坐标交叉匹配,清原镇,0.4,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11669,Yanpen,盐盆街道（浙江省·温州市·乐清市）,120.9701,28.0435,中文行政地名与原名、邻近坐标交叉匹配,盐盆街道,4.07,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9457,Sangzhi,桑植县（湖南省·张家界市）,110.1695,29.4082,中文行政地名与原名、邻近坐标交叉匹配,桑植县,0.27,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5150,Haiyuan,海原县（宁夏回族自治区·中卫市）,105.6481,36.5698,中文行政地名与原名、邻近坐标交叉匹配,海原县,0.24,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10421,Hengdong,衡东县（湖南省·衡阳市）,112.9486,27.0909,中文行政地名与原名、邻近坐标交叉匹配,衡东县,1.16,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10401,Luotian County,罗田县（湖北省·黄冈市）,115.3913,30.7841,中文行政地名与原名、邻近坐标交叉匹配,罗田县,1.46,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6997,Lancang,勐朗村附近城市中心（云南·思茅）,99.93,22.5668,附近地名描述，原名待核实,勐朗村,0.08,https://www.geonames.org/13724118/
+7229,Zuoyun,左云县（山西省·大同市）,112.7095,40.0188,中文行政地名与原名、邻近坐标交叉匹配,左云县,0.09,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6163,Hengshan,横山区（陕西省·榆林市）,109.2817,37.9633,中文行政地名与原名、邻近坐标交叉匹配,横山区,1.75,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+4000,Minhe,民和回族土族自治县（青海省·海东市）,102.8053,36.3326,中文行政地名与原名、邻近坐标交叉匹配,民和回族土族自治县,2.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10843,Hanshan,含山县（安徽省·马鞍山市）,118.0972,31.7285,中文行政地名与原名、邻近坐标交叉匹配,含山县,1.61,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8127,Baishui,白水县（陕西省·渭南市）,109.5912,35.1857,中文行政地名与原名、邻近坐标交叉匹配,白水县,0.63,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+2850,Qitai,奇台镇（新疆维吾尔自治区·昌吉回族自治州·奇台县）,89.5855,44.0283,中文行政地名与原名、邻近坐标交叉匹配,奇台镇,1.09,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10617,Yongxing,永兴县（湖南省·郴州市）,113.1095,26.1329,中文行政地名与原名、邻近坐标交叉匹配,永兴县,1.3,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8671,Shizong,师宗县（云南省·曲靖市）,103.9942,24.8336,中文行政地名与原名、邻近坐标交叉匹配,师宗县,0.68,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+1239,Anarkol,巴楚附近城市中心（新疆·喀什）,78.5489,39.7863,附近地名描述，原名待核实,巴楚,0.57,https://www.geonames.org/13457413/
+8927,Shangdang,上党区（山西省·长治市）,113.0572,36.0607,中文行政地名与原名、邻近坐标交叉匹配,上党区,0.16,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10035,Litang,黎塘镇（广西壮族自治区·南宁市·宾阳县）,109.1433,23.2094,中文行政地名与原名、邻近坐标交叉匹配,黎塘镇,0.55,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10427,Gugang,古港镇（湖南省·长沙市·浏阳市）,113.7509,28.2853,中文行政地名与原名、邻近坐标交叉匹配,古港镇,0.58,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8727,Jiangxian,绛县（山西省·运城市）,111.5731,35.4915,中文行政地名与原名、邻近坐标交叉匹配,绛县,0.68,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5028,Lingwu,灵武市（宁夏回族自治区·银川市）,106.3374,38.0961,中文行政地名与原名、邻近坐标交叉匹配,灵武市,1.6,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8959,Maguan,马关县（云南省·文山壮族苗族自治州）,104.3937,23.0173,中文行政地名与原名、邻近坐标交叉匹配,马关县,0.71,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6127,Fengqing County,凤庆县（云南省·临沧市）,99.9147,24.5987,中文行政地名与原名、邻近坐标交叉匹配,凤庆县,2.46,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9553,Wudi,无棣县（山东省·滨州市）,117.6091,37.7554,中文行政地名与原名、邻近坐标交叉匹配,无棣县,3.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10369,Guzhen,固镇县（安徽省·蚌埠市）,117.32,33.325,中文行政地名与原名、邻近坐标交叉匹配,固镇县,0.38,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11587,Wencheng,文成县（浙江省·温州市）,120.1017,27.7849,中文行政地名与原名、邻近坐标交叉匹配,文成县,1.01,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9179,Wengan,瓮安县（贵州省·黔南布依族苗族自治州）,107.4676,27.0782,中文行政地名与原名、邻近坐标交叉匹配,瓮安县,1.19,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7153,Jinggu,景谷傣族彝族自治县（云南省·普洱市）,100.708,23.5018,中文行政地名与原名、邻近坐标交叉匹配,景谷傣族彝族自治县,0.22,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8877,Sartu,多彩社区附近城市中心（黑龙江）,125.0125,46.6055,附近地名描述，原名待核实,多彩社区,0.39,https://www.geonames.org/12412526/
+11555,Taishun,泰顺县（浙江省·温州市）,119.715,27.5647,中文行政地名与原名、邻近坐标交叉匹配,泰顺县,0.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+1821,Altay,金山路附近城市中心（新疆·阿勒泰）,88.1337,47.8406,附近地名描述，原名待核实,金山路,1.1,https://www.geonames.org/1529651/
+10063,Shanting,山亭区（山东省·枣庄市）,117.4434,35.1028,中文行政地名与原名、邻近坐标交叉匹配,山亭区,2.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8941,Daozhen,冉角坝附近城市中心（贵州·遵义）,107.6029,28.8802,附近地名描述，原名待核实,冉角坝,0.09,https://www.geonames.org/10029821/
+11141,Shexian,歙县（安徽省·黄山市）,118.4471,29.8945,中文行政地名与原名、邻近坐标交叉匹配,歙县,3.99,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9193,Woluogu,窝洛沽镇（河北省·唐山市·玉田县）,117.7697,39.6702,中文行政地名与原名、邻近坐标交叉匹配,窝洛沽镇,1.04,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8181,Songming,嵩明县（云南省·昆明市）,103.0462,25.3417,中文行政地名与原名、邻近坐标交叉匹配,嵩明县,0.4,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8691,Ongniud,乌丹附近城市中心（内蒙古·赤峰）,119.0066,42.9328,附近地名描述，原名待核实,乌丹,1.42,https://www.geonames.org/2034135/
+8711,Shanyang,山阳县（陕西省·商洛市）,109.8774,33.5329,中文行政地名与原名、邻近坐标交叉匹配,山阳县,1.18,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11545,Dehua,德化县（福建省·泉州市）,118.2402,25.4973,中文行政地名与原名、邻近坐标交叉匹配,德化县,0.74,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+3914,Haidong,海东市（青海省）,102.3938,36.4775,中文行政地名与原名、邻近坐标交叉匹配,海东市,1.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8943,Yuanbaoshan,元宝山区（内蒙古自治区·赤峰市）,119.2773,42.0434,中文行政地名与原名、邻近坐标交叉匹配,元宝山区,1.51,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10451,Shatian,沙田镇（广西壮族自治区·贺州市·平桂区）,111.4657,24.3388,中文行政地名与原名、邻近坐标交叉匹配,沙田镇,2.53,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10499,Lanshan,蓝山县（湖南省·永州市）,112.192,25.388,中文行政地名与原名、邻近坐标交叉匹配,蓝山县,1.77,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10953,Fanchang,繁昌县（安徽省·芜湖市）,118.1881,31.0928,中文行政地名与原名、邻近坐标交叉匹配,繁昌县,2.62,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5445,Xiji,西吉县（宁夏回族自治区·固原市）,105.7143,35.973,中文行政地名与原名、邻近坐标交叉匹配,西吉县,1.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8391,Dongsheng,东升街道（四川省·泸州市·纳溪区）,105.4123,28.8334,中文行政地名与原名、邻近坐标交叉匹配,东升街道,6.91,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10085,Taozhuang,陶庄镇（山东省·枣庄市·薛城区）,117.3535,34.876,中文行政地名与原名、邻近坐标交叉匹配,陶庄镇,0.57,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8787,Heshun,和顺县（山西省·晋中市）,113.5669,37.3359,中文行政地名与原名、邻近坐标交叉匹配,和顺县,0.87,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9777,Minggang,明港镇（河南省·信阳市·平桥区）,114.04,32.4779,中文行政地名与原名、邻近坐标交叉匹配,明港镇,2.65,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7887,Xinping,新平彝族傣族自治县（云南省·玉溪市）,101.9949,24.0707,中文行政地名与原名、邻近坐标交叉匹配,新平彝族傣族自治县,0.64,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10755,Yongxin County,永新县（江西省·吉安市）,114.2383,26.9599,中文行政地名与原名、邻近坐标交叉匹配,永新县,1.44,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11095,Jinxi,金溪县（江西省·抚州市）,116.7698,27.929,中文行政地名与原名、邻近坐标交叉匹配,金溪县,1.01,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10351,Jianghua,江华瑶族自治县（湖南省·永州市）,111.5798,25.1905,中文行政地名与原名、邻近坐标交叉匹配,江华瑶族自治县,0.58,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5983,Ulaan Moron,乌兰木伦附近城市中心（内蒙古）,110.1986,39.2866,附近地名描述，原名待核实,乌兰木伦,1.14,https://www.geonames.org/8648767/
+9171,Shaliuhe,沙流河镇（河北省·唐山市·丰润区）,117.9231,39.8846,中文行政地名与原名、邻近坐标交叉匹配,沙流河镇,3.13,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7166,Fengzhen,丰镇市（内蒙古自治区·乌兰察布市）,113.1381,40.4353,中文行政地名与原名、邻近坐标交叉匹配,丰镇市,1.96,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9705,Ningling,宁陵县（河南省·商丘市）,115.3111,34.4535,中文行政地名与原名、邻近坐标交叉匹配,宁陵县,1.69,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7114,Huili,会理县（四川省·凉山彝族自治州）,102.2444,26.6643,中文行政地名与原名、邻近坐标交叉匹配,会理县,0.78,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9555,Nancha,南岔县（黑龙江省·伊春市）,129.277,47.1375,中文行政地名与原名、邻近坐标交叉匹配,南岔县,1.18,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6679,Shangdu,七台附近城市中心（内蒙古·乌兰察布）,113.5576,41.5644,附近地名描述，原名待核实,七台,2.58,https://www.geonames.org/2035032/
+9413,Zigui,秭归县（湖北省·宜昌市）,110.9712,30.7884,中文行政地名与原名、邻近坐标交叉匹配,秭归县,5.0,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8785,Qiubei,丘北县（云南省·文山壮族苗族自治州）,104.1777,24.0456,中文行政地名与原名、邻近坐标交叉匹配,丘北县,1.34,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7023,Nanhua,南华县（云南省·楚雄彝族自治州）,101.2801,25.2031,中文行政地名与原名、邻近坐标交叉匹配,南华县,0.5,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9667,Weiqiao,魏桥镇（山东省·滨州市·邹平市）,117.4773,37.0274,中文行政地名与原名、邻近坐标交叉匹配,魏桥镇,2.64,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8061,Yangyuan,阳原县（河北省·张家口市）,114.1564,40.1128,中文行政地名与原名、邻近坐标交叉匹配,阳原县,0.37,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8983,Anping,安平镇（河北省·廊坊市·香河县）,116.9014,39.7148,中文行政地名与原名、邻近坐标交叉匹配,安平镇,0.71,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10625,Songshan,嵩山街道（山东省·威海市·环翠区）,122.1504,37.4109,中文行政地名与原名、邻近坐标交叉匹配,嵩山街道,2.19,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9585,Huimin,惠民县（山东省·滨州市）,117.513,37.4771,中文行政地名与原名、邻近坐标交叉匹配,惠民县,2.1,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6019,Huating,华亭市（甘肃省·平凉市）,106.6387,35.2119,中文行政地名与原名、邻近坐标交叉匹配,华亭市,2.29,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7624,Wuding,武定县（云南省·楚雄彝族自治州）,102.4045,25.5351,中文行政地名与原名、邻近坐标交叉匹配,武定县,0.61,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8777,Danfeng,丹凤县（陕西省·商洛市）,110.3313,33.689,中文行政地名与原名、邻近坐标交叉匹配,丹凤县,1.41,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8715,Xunyang,旬阳县（陕西省·安康市）,109.3534,32.8319,中文行政地名与原名、邻近坐标交叉匹配,旬阳县,1.91,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9177,Ruyang County,汝阳县（河南省·洛阳市）,112.4683,34.1534,中文行政地名与原名、邻近坐标交叉匹配,汝阳县,1.26,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6873,Lüeyang,后园里附近城市中心（陕西·汉中）,106.1465,33.3423,附近地名描述，原名待核实,后园里,0.7,https://www.geonames.org/7408634/
+6231,Midu,弥渡县（云南省·大理白族自治州）,100.4777,25.3459,中文行政地名与原名、邻近坐标交叉匹配,弥渡县,2.03,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9153,Dejiang,德江县（贵州省·铜仁市）,108.1134,28.2726,中文行政地名与原名、邻近坐标交叉匹配,德江县,1.3,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8411,Heyang,合阳县（陕西省·渭南市）,110.1444,35.2381,中文行政地名与原名、邻近坐标交叉匹配,合阳县,1.19,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8431,Xiangning,乡宁县（山西省·临汾市）,110.8455,35.973,中文行政地名与原名、邻近坐标交叉匹配,乡宁县,0.82,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9383,Nandagang Management Area,王徐庄村附近城市中心（河北·沧州）,117.3704,38.4684,附近地名描述，原名待核实,王徐庄村,1.34,https://www.geonames.org/1791851/
+9103,Fenggang,凤冈县（贵州省·遵义市）,107.7202,27.9714,中文行政地名与原名、邻近坐标交叉匹配,凤冈县,1.23,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10355,Panji,潘集区（安徽省·淮南市）,116.8227,32.7715,中文行政地名与原名、邻近坐标交叉匹配,潘集区,1.91,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11045,Yihuang,宜黄县（江西省·抚州市）,116.2263,27.5562,中文行政地名与原名、邻近坐标交叉匹配,宜黄县,1.67,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6282,Horinger,和林格尔附近城市中心（内蒙古·和林格尔）,111.8007,40.377,附近地名描述，原名待核实,和林格尔,1.84,https://www.geonames.org/2033051/
+9155,Goushi,缑氏镇（河南省·洛阳市·偃师市）,112.8024,34.6189,中文行政地名与原名、邻近坐标交叉匹配,缑氏镇,0.87,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8919,Yunxi,郧西县（湖北省·十堰市）,110.4201,32.9962,中文行政地名与原名、邻近坐标交叉匹配,郧西县,1.2,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8791,Anzhou,安州街道（河北省·承德市·隆化县）,117.7318,41.3209,中文行政地名与原名、邻近坐标交叉匹配,安州街道,0.65,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10363,Sihecun,孔集村附近城市中心（安徽·淮南）,116.7815,32.6937,附近地名描述，原名待核实,孔集村,0.57,https://www.geonames.org/10416065/
+7503,Arun,东光附近城市中心（内蒙古·呼伦贝尔）,123.452,48.1228,附近地名描述，原名待核实,东光,3.38,https://www.geonames.org/8439497/
+8145,Jinning,晋宁区（云南省·昆明市）,102.602,24.67,中文行政地名与原名、邻近坐标交叉匹配,晋宁区,0.68,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10523,Huoshan,霍山县（安徽省·六安市）,116.3389,31.4104,中文行政地名与原名、邻近坐标交叉匹配,霍山县,1.57,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9187,Funing,富宁县（云南省·文山壮族苗族自治州）,105.6285,23.6272,中文行政地名与原名、邻近坐标交叉匹配,富宁县,1.03,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8406,Bairin Right Banner,大板附近城市中心（内蒙古·赤峰）,118.6742,43.5253,附近地名描述，原名待核实,大板,1.08,https://www.geonames.org/2038025/
+7372,Wangcang County,旺苍县（四川省·广元市）,106.2821,32.2322,中文行政地名与原名、邻近坐标交叉匹配,旺苍县,1.39,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10365,Hengshan,衡山县（湖南省·衡阳市）,112.8618,27.2431,中文行政地名与原名、邻近坐标交叉匹配,衡山县,1.57,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8587,Wanrong,万荣县（山西省·运城市）,110.8385,35.4216,中文行政地名与原名、邻近坐标交叉匹配,万荣县,0.55,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5470,Yanchi,盐池县（宁夏回族自治区·吴忠市）,107.3857,37.7864,中文行政地名与原名、邻近坐标交叉匹配,盐池县,2.45,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7971,Dai,代县（山西省·忻州市）,112.9552,39.0728,中文行政地名与原名、邻近坐标交叉匹配,代县,0.98,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9259,Laifeng,来凤县（湖北省·恩施土家族苗族自治州）,109.4064,29.502,中文行政地名与原名、邻近坐标交叉匹配,来凤县,0.74,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6439,Pujiang,蒲江县（四川省·成都市）,103.5229,30.2106,中文行政地名与原名、邻近坐标交叉匹配,蒲江县,1.34,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9157,Fangxian,房县（湖北省·十堰市）,110.7372,32.0641,中文行政地名与原名、邻近坐标交叉匹配,房县,1.97,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+3734,Shangguancun,黄家寨附近城市中心（青海·西宁）,101.7329,36.8953,附近地名描述，原名待核实,黄家寨,3.53,https://www.geonames.org/8578248/
+8973,Suiyang,绥阳县（贵州省·遵义市）,107.187,27.9629,中文行政地名与原名、邻近坐标交叉匹配,绥阳县,1.5,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6887,Pianguan,偏关县（山西省·忻州市）,111.4963,39.4381,中文行政地名与原名、邻近坐标交叉匹配,偏关县,1.63,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9719,Taian,台安县（辽宁省·鞍山市）,122.431,41.3885,中文行政地名与原名、邻近坐标交叉匹配,台安县,3.48,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7747,Jingle,静乐县（山西省·忻州市）,111.9448,38.3531,中文行政地名与原名、邻近坐标交叉匹配,静乐县,1.34,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10619,Liannan,连南瑶族自治县（广东省·清远市）,112.2801,24.7119,中文行政地名与原名、邻近坐标交叉匹配,连南瑶族自治县,2.57,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9821,SHIBU,石埠街道（广西壮族自治区·南宁市·西乡塘区）,108.1574,22.8337,中文行政地名与原名、邻近坐标交叉匹配,石埠街道,3.83,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10599,Tangzhui,上圩村附近城市中心（广东）,110.5433,21.4762,附近地名描述，原名待核实,上圩村,0.37,https://www.geonames.org/12410221/
+7761,Tianzhen,天镇县（山西省·大同市）,114.0873,40.4219,中文行政地名与原名、邻近坐标交叉匹配,天镇县,1.0,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8883,Yuanshi,元氏县（河北省·石家庄市）,114.5252,37.7598,中文行政地名与原名、邻近坐标交叉匹配,元氏县,1.54,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8687,Quwo,曲沃县（山西省·临汾市）,111.4716,35.649,中文行政地名与原名、邻近坐标交叉匹配,曲沃县,0.99,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+3033,Shigatse,扎西吉彩附近城市中心（西藏·日喀则）,88.8807,29.2591,附近地名描述，原名待核实,扎西吉彩,0.28,https://www.geonames.org/9102246/
+4042,Honggu,红古区（甘肃省·兰州市）,102.8695,36.3414,中文行政地名与原名、邻近坐标交叉匹配,红古区,1.22,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8997,Xinji,新集镇（河北省·廊坊市·三河市）,117.1335,39.8668,中文行政地名与原名、邻近坐标交叉匹配,新集镇,5.01,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9639,Faku,法库县（辽宁省·沈阳市）,123.3926,42.4875,中文行政地名与原名、邻近坐标交叉匹配,法库县,3.05,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10609,Banpuzhen,板浦镇（江苏省·连云港市·海州区）,119.2422,34.4796,中文行政地名与原名、邻近坐标交叉匹配,板浦镇,1.74,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11569,Zhenhai District,镇海区（浙江省·宁波市）,121.5793,29.9714,中文行政地名与原名、邻近坐标交叉匹配,镇海区,2.29,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+3825,Huzhu,互助土族自治县（青海省·海东市）,101.9566,36.8337,中文行政地名与原名、邻近坐标交叉匹配,互助土族自治县,1.95,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8578,Huayin,华阴市（陕西省·渭南市）,110.0948,34.5579,中文行政地名与原名、邻近坐标交叉匹配,华阴市,1.58,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8723,Yushe,榆社县（山西省·晋中市）,112.9702,37.067,中文行政地名与原名、邻近坐标交叉匹配,榆社县,1.45,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9993,Datun,大屯街道（江苏省·徐州市·沛县）,116.8987,34.8019,中文行政地名与原名、邻近坐标交叉匹配,大屯街道,1.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+4765,Qipanjing,棋盘井镇（内蒙古自治区·鄂尔多斯市·鄂托克旗）,107.037,39.3935,中文行政地名与原名、邻近坐标交叉匹配,棋盘井镇,1.61,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9411,Caofeidian,曹妃甸区（河北省·唐山市）,118.4311,39.2777,中文行政地名与原名、邻近坐标交叉匹配,曹妃甸区,3.05,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10735,Chaisang,柴桑区（江西省·九江市）,115.9009,29.6128,中文行政地名与原名、邻近坐标交叉匹配,柴桑区,1.61,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+486,Yengisar,英巴扎村附近城市中心（新疆·喀什）,76.1652,38.9393,附近地名描述，原名待核实,英巴扎村,0.24,https://www.geonames.org/11891454/
+8899,Zhenning,镇宁布依族苗族自治县（贵州省·安顺市）,105.763,26.0613,中文行政地名与原名、邻近坐标交叉匹配,镇宁布依族苗族自治县,1.39,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6694,Liangcheng,凉城县（内蒙古自治区·乌兰察布市）,112.4874,40.525,中文行政地名与原名、邻近坐标交叉匹配,凉城县,2.38,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+1456,Xinying District,新営区（台湾省·新营区）,120.2979,23.3054,原名与附近中文别名匹配,新営区,1.3,https://www.geonames.org/1668353/
+8311,Guangling,广灵县（山西省·大同市）,114.2793,39.7684,中文行政地名与原名、邻近坐标交叉匹配,广灵县,0.84,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11459,Songyang County,松阳县（浙江省·丽水市）,119.483,28.4552,中文行政地名与原名、邻近坐标交叉匹配,松阳县,0.54,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7964,Jingyang,泾阳县（陕西省·咸阳市）,108.8264,34.5275,中文行政地名与原名、邻近坐标交叉匹配,泾阳县,2.2,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8713,Xia,夏县（山西省·运城市）,111.2162,35.1421,中文行政地名与原名、邻近坐标交叉匹配,夏县,1.1,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10327,Gushan,孤山镇（辽宁省·丹东市·东港市）,123.5849,39.8936,中文行政地名与原名、邻近坐标交叉匹配,孤山镇,1.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7810,Morin Dawa,西尼尔基附近城市中心（内蒙古·呼伦贝尔）,124.4809,48.4717,附近地名描述，原名待核实,西尼尔基,0.36,https://www.geonames.org/8444990/
+9161,Jianshi,建始县（湖北省·恩施土家族苗族自治州）,109.7063,30.6042,中文行政地名与原名、邻近坐标交叉匹配,建始县,2.17,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9647,Xihua,西华县（河南省·周口市）,114.5274,33.7931,中文行政地名与原名、邻近坐标交叉匹配,西华县,2.34,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9377,Guodian,郭店镇（河南省·郑州市·新郑市）,113.6888,34.5492,中文行政地名与原名、邻近坐标交叉匹配,郭店镇,4.05,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9575,Mayang,麻阳苗族自治县（湖南省·怀化市）,109.8003,27.8697,中文行政地名与原名、邻近坐标交叉匹配,麻阳苗族自治县,0.93,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5964,Togtoh,托克托附近城市中心（内蒙古·托克托）,111.1909,40.2785,附近地名描述，原名待核实,托克托,3.33,https://www.geonames.org/2034427/
+10773,Jianhuai,沙庄村附近城市中心（江苏·淮安）,119.1503,33.4636,附近地名描述，原名待核实,沙庄村,0.83,https://www.geonames.org/11533878/
+8655,Jarud,扎鲁特旗附近城市中心（内蒙古·通辽）,120.9075,44.5513,附近地名描述，原名待核实,扎鲁特旗,7.43,https://www.geonames.org/2035930/
+9825,Shanhe,山河镇（黑龙江省·哈尔滨市·五常市）,127.2088,44.7077,中文行政地名与原名、邻近坐标交叉匹配,山河镇,1.56,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8799,Zuoquan,左权县（山西省·晋中市）,113.3712,37.0846,中文行政地名与原名、邻近坐标交叉匹配,左权县,1.34,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10713,Sanhe,三河镇（安徽省·合肥市·肥西县）,117.2545,31.5049,中文行政地名与原名、邻近坐标交叉匹配,三河镇,1.84,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11607,Yongtai County,永泰县（福建省·福州市）,118.9477,25.8675,中文行政地名与原名、邻近坐标交叉匹配,永泰县,1.1,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9041,Lingchuan,陵川县（山西省·晋城市）,113.2732,35.7803,中文行政地名与原名、邻近坐标交叉匹配,陵川县,1.29,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8253,Xundian,寻甸回族彝族自治县（云南省·昆明市）,103.2611,25.5562,中文行政地名与原名、邻近坐标交叉匹配,寻甸回族彝族自治县,0.89,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9869,Shangsi County,上思县（广西壮族自治区·防城港市）,107.9754,22.1543,中文行政地名与原名、邻近坐标交叉匹配,上思县,1.67,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8995,Zhushan,竹山县（湖北省·十堰市）,110.2247,32.2278,中文行政地名与原名、邻近坐标交叉匹配,竹山县,1.06,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8446,Huaning,华宁县（云南省·玉溪市）,102.9263,24.1922,中文行政地名与原名、邻近坐标交叉匹配,华宁县,1.17,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8615,Muguo,木果镇（贵州省·六盘水市·水城县）,104.8248,26.7529,中文行政地名与原名、邻近坐标交叉匹配,木果镇,3.44,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10575,Matian,马田镇（湖南省·郴州市·永兴县）,112.8892,26.1034,中文行政地名与原名、邻近坐标交叉匹配,马田镇,1.47,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11025,Dantu District,丹徒区（江苏省·镇江市）,119.4483,32.1244,中文行政地名与原名、邻近坐标交叉匹配,丹徒区,1.67,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10551,Ledong Li Autonomous County,乐东黎族自治县附近城市中心（海南·乐东黎族自治县）,109.1768,18.7505,附近地名描述，原名待核实,乐东黎族自治县,0.47,https://www.geonames.org/1816887/
+6073,Yingjing,青华附近城市中心（四川·雅安）,102.8269,29.792,附近地名描述，原名待核实,青华,1.23,https://www.geonames.org/10199714/
+11683,Dongtou,洞头区（浙江省·温州市）,121.1546,27.8443,中文行政地名与原名、邻近坐标交叉匹配,洞头区,0.92,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8494,Zhanyi,沾益区（云南省·曲靖市）,103.8185,25.594,中文行政地名与原名、邻近坐标交叉匹配,沾益区,1.73,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10319,Yeji District,叶集区（安徽省·六安市）,115.8913,31.8489,中文行政地名与原名、邻近坐标交叉匹配,叶集区,5.52,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8865,Yanshan,砚山县（云南省·文山壮族苗族自治州）,104.3426,23.6147,中文行政地名与原名、邻近坐标交叉匹配,砚山县,0.37,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8991,Xiuwen,修文县（贵州省·贵阳市）,106.5966,26.8458,中文行政地名与原名、邻近坐标交叉匹配,修文县,0.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7656,Luquan,禄劝彝族苗族自治县（云南省·昆明市）,102.4711,25.5604,中文行政地名与原名、邻近坐标交叉匹配,禄劝彝族苗族自治县,0.7,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10727,Xiaochikou,小池附近城市中心（湖北·黄冈）,115.991,29.7536,附近地名描述，原名待核实,小池,0.14,https://www.geonames.org/1790300/
+9903,Xianhu Economic Development Zone,盘古社区附近城市中心（广西·南宁）,108.441,22.8128,附近地名描述，原名待核实,盘古社区,0.36,https://www.geonames.org/12271572/
+4204,Dengkou,磴口县（内蒙古自治区·巴彦淖尔市）,107.0048,40.3367,中文行政地名与原名、邻近坐标交叉匹配,磴口县,0.82,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11093,Binjiangzhen,滨江镇（江苏省·泰州市·泰兴市）,119.9244,32.1589,中文行政地名与原名、邻近坐标交叉匹配,滨江镇,1.83,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8857,Puding,普定县（贵州省·安顺市）,105.7406,26.3057,中文行政地名与原名、邻近坐标交叉匹配,普定县,0.84,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10989,Dagang,大冈镇（江苏省·盐城市·盐都区）,120.1049,33.1908,中文行政地名与原名、邻近坐标交叉匹配,大冈镇,0.7,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8627,Xiangfen,襄汾县（山西省·临汾市）,111.4283,35.8854,中文行政地名与原名、邻近坐标交叉匹配,襄汾县,1.86,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9185,Xianfeng,咸丰县（湖北省·恩施土家族苗族自治州）,109.1516,29.6811,中文行政地名与原名、邻近坐标交叉匹配,咸丰县,1.21,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6499,Hongya,洪雅县（四川省·眉山市）,103.3831,29.9116,中文行政地名与原名、邻近坐标交叉匹配,洪雅县,0.35,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10529,Fengyang,凤阳县（安徽省·滁州市）,117.5454,32.8665,中文行政地名与原名、邻近坐标交叉匹配,凤阳县,1.73,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8346,Wutai,五台县（山西省·忻州市）,113.2538,38.7171,中文行政地名与原名、邻近坐标交叉匹配,五台县,2.01,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10677,Lianhua,莲花县（江西省·萍乡市）,113.9456,27.1416,中文行政地名与原名、邻近坐标交叉匹配,莲花县,2.44,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11495,Nanma,南马镇（浙江省·金华市·东阳市）,120.2158,29.11,中文行政地名与原名、邻近坐标交叉匹配,南马镇,1.19,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9597,Wuxi,武溪镇（湖南省·湘西土家族苗族自治州·泸溪县）,110.1507,28.2684,中文行政地名与原名、邻近坐标交叉匹配,武溪镇,1.37,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+3870,Ping'an,平安区（青海省·海东市）,102.1034,36.4995,中文行政地名与原名、邻近坐标交叉匹配,平安区,1.26,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7431,Qikou,碛口镇（山西省·吕梁市·临县）,110.8951,37.7112,中文行政地名与原名、邻近坐标交叉匹配,碛口镇,10.65,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11433,Dachen town,大陈镇（浙江省·金华市·义乌市）,120.1074,29.4593,中文行政地名与原名、邻近坐标交叉匹配,大陈镇,2.78,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7950,Yichezhen,迤车镇（云南省·曲靖市·会泽县）,103.5146,26.8205,中文行政地名与原名、邻近坐标交叉匹配,迤车镇,0.85,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+1992,Dushanzi,独山子区（新疆维吾尔自治区·克拉玛依市）,84.8781,44.3309,中文行政地名与原名、邻近坐标交叉匹配,独山子区,1.29,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7241,Qishan,岐山县（陕西省·宝鸡市）,107.6235,34.4448,中文行政地名与原名、邻近坐标交叉匹配,岐山县,0.66,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9997,Gongchangling,红穆村附近城市中心（辽宁·辽阳）,123.4158,41.1272,附近地名描述，原名待核实,红穆村,1.48,https://www.geonames.org/11865933/
+10455,Changjiang Li Autonomous County,昌江黎族自治县（海南·昌江黎族自治县）,109.0507,19.267,原名与附近中文别名匹配,昌江黎族自治县,7.79,https://www.geonames.org/12324197/
+8915,Licheng,黎城县（山西省·长治市）,113.3844,36.5039,中文行政地名与原名、邻近坐标交叉匹配,黎城县,0.97,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8157,Gaoling,高陵区（陕西省·西安市）,109.0888,34.5318,中文行政地名与原名、邻近坐标交叉匹配,高陵区,1.15,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9173,Xiaodong,小董乡（河南省·焦作市·武陟县）,113.2526,35.0722,中文行政地名与原名、邻近坐标交叉匹配,小董乡,2.56,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8458,Fenxi,汾西县（山西省·临汾市）,111.5463,36.6577,中文行政地名与原名、邻近坐标交叉匹配,汾西县,2.08,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5787,Tumed Left Banner,土默特右旗附近城市中心（内蒙古·呼和浩特）,111.1323,40.718,附近地名描述，原名待核实,土默特右旗,0.7,https://www.geonames.org/2035416/
+4280,Xincheng,新城镇（甘肃省·兰州市·西固区）,103.4361,36.1571,中文行政地名与原名、邻近坐标交叉匹配,新城镇,3.52,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9653,Ningming,宁明县（广西壮族自治区·崇左市）,107.0586,22.1294,中文行政地名与原名、邻近坐标交叉匹配,宁明县,3.15,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9863,Liu'erbao,刘二堡镇（辽宁省·辽阳市·辽阳县）,122.9153,41.2128,中文行政地名与原名、邻近坐标交叉匹配,刘二堡镇,1.8,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9439,Baojing,保靖县（湖南省·湘西土家族苗族自治州）,109.6448,28.7144,中文行政地名与原名、邻近坐标交叉匹配,保靖县,2.31,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11215,Dapeng New District,葵涌附近城市中心（广东·深圳）,114.4235,22.6335,附近地名描述，原名待核实,葵涌,0.93,https://www.geonames.org/1804658/
+8725,Qin,沁县（山西省·长治市）,112.6873,36.7545,中文行政地名与原名、邻近坐标交叉匹配,沁县,1.83,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7845,Fumin,富民县（云南省·昆明市）,102.5193,25.2283,中文行政地名与原名、邻近坐标交叉匹配,富民县,1.49,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5567,Jingning,静宁县（甘肃省·平凉市）,105.7263,35.5353,中文行政地名与原名、邻近坐标交叉匹配,静宁县,1.35,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+4801,Yuzhong,榆中县（甘肃省·兰州市）,104.1153,35.8547,中文行政地名与原名、邻近坐标交叉匹配,榆中县,0.76,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9219,Youyang,酉阳土家族苗族自治县（重庆市）,108.767,28.8462,中文行政地名与原名、邻近坐标交叉匹配,酉阳土家族苗族自治县,0.74,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9303,Jingxian,景县（河北省·衡水市）,116.2569,37.6891,中文行政地名与原名、邻近坐标交叉匹配,景县,2.1,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8925,Santai,三台镇（河北省·保定市·安新县）,115.8525,38.966,中文行政地名与原名、邻近坐标交叉匹配,三台镇,1.57,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7696,Gasa,嘎洒镇（云南省·西双版纳傣族自治州·景洪市）,100.7854,21.9712,中文行政地名与原名、邻近坐标交叉匹配,嘎洒镇,2.27,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+6724,Huade,化德县（内蒙古自治区·乌兰察布市）,114.0124,41.8987,中文行政地名与原名、邻近坐标交叉匹配,化德县,1.26,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9645,Zhanhuaqu,沾化区（山东省·滨州市）,118.1175,37.698,中文行政地名与原名、邻近坐标交叉匹配,沾化区,1.33,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5208,Huining,会宁县（甘肃省·白银市）,105.0502,35.6927,中文行政地名与原名、邻近坐标交叉匹配,会宁县,1.07,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5179,Yingjiang County,盈江县（云南省·德宏傣族景颇族自治州）,97.9347,24.7161,中文行政地名与原名、邻近坐标交叉匹配,盈江县,2.58,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10567,Anren,安仁县（湖南省·郴州市）,113.2585,26.7107,中文行政地名与原名、邻近坐标交叉匹配,安仁县,1.77,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10821,Ruyuan,乳源瑶族自治县（广东省·韶关市）,113.2815,24.779,中文行政地名与原名、邻近坐标交叉匹配,乳源瑶族自治县,0.38,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+10641,Wuzhishan City,五指山市（海南省·省直辖县级行政区划）,109.5169,18.7753,中文行政地名与原名、邻近坐标交叉匹配,五指山市,0.94,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7329,Yanting,盐亭县（四川省·绵阳市）,105.3878,31.2301,中文行政地名与原名、邻近坐标交叉匹配,盐亭县,1.9,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+3531,Huangyuan,湟源县（青海省·西宁市）,101.2605,36.6841,中文行政地名与原名、邻近坐标交叉匹配,湟源县,0.53,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+8073,Yuanjiang,元江哈尼族彝族傣族自治县（云南省·玉溪市）,101.9931,23.6022,中文行政地名与原名、邻近坐标交叉匹配,元江哈尼族彝族傣族自治县,1.16,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7789,Yimen,易门县（云南省·玉溪市）,102.168,24.6909,中文行政地名与原名、邻近坐标交叉匹配,易门县,1.51,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5543,Mang,芒市（云南省·德宏傣族景颇族自治州）,98.5852,24.4436,中文行政地名与原名、邻近坐标交叉匹配,芒市,1.46,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+3583,Minqin,民勤县（甘肃省·武威市）,103.0934,38.6282,中文行政地名与原名、邻近坐标交叉匹配,民勤县,0.67,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+11393,Yongding,永定区（福建省·龙岩市）,116.7215,24.7203,中文行政地名与原名、邻近坐标交叉匹配,永定区,2.03,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+7179,Binzhou,彬州市（陕西省·咸阳市）,108.0832,35.0373,中文行政地名与原名、邻近坐标交叉匹配,彬州市,1.37,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+5926,Yongde,永德县（云南省·临沧市）,99.2581,24.0205,中文行政地名与原名、邻近坐标交叉匹配,永德县,0.86,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9949,Qianjin,千金乡（辽宁省·抚顺市·新抚区）,123.9501,41.7992,中文行政地名与原名、邻近坐标交叉匹配,千金乡,1.3,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
+9475,Tianyang,田阳区（广西壮族自治区·百色市）,106.9055,23.736,中文行政地名与原名、邻近坐标交叉匹配,田阳区,1.75,https://github.com/Sanotsu/regional-coordinates-of-China/blob/master/pcas-data/pcas-code-with-coordinates.json
