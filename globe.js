@@ -166,6 +166,15 @@
     viewer.scene.screenSpaceCameraController.inertiaZoom=0.82;
     // 限制滚轮单次位移，避免全国视角下缩放跳跃过大。
     viewer.scene.screenSpaceCameraController.maximumMovementRatio=0.03;
+    // Ctrl + 滚轮用于精细缩放；普通滚轮仍由 Cesium 处理。
+    viewer.canvas.addEventListener('wheel',event=>{
+      if(!event.ctrlKey)return;
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      const height=viewer.camera.positionCartographic.height;
+      const distance=Math.max(120,Math.min(height*.012,180000));
+      if(event.deltaY<0)viewer.camera.zoomIn(distance);else viewer.camera.zoomOut(distance);
+    },{capture:true,passive:false});
     viewer.scene.screenSpaceCameraController.enableCollisionDetection=true;
 
     window.initBasemaps(viewer,CONFIG);
