@@ -3,8 +3,9 @@
 > 中国科学院大学《现代地图学》课程实践作品  
 > 中国城市热环境与清凉资源空间公平性 WebGIS
 
-在线地址：[https://why082304.github.io/urban-climate-atlas/](https://why082304.github.io/urban-climate-atlas/)  
-作者：`姓名 / 学号 / 单位`
+[在线访问地图](https://why082304.github.io/urban-climate-atlas/)
+
+作者：`王昊宇 / 202618006010056 / 中科院地理所`
 
 ## 项目概述
 
@@ -35,13 +36,13 @@
 
 | 数据 | 来源 | 用途 |
 |---|---|---|
-| 城市中心与城市形态 | JRC GHS-UCDB | 全国统计单元与城市背景 |
-| 地表温度 | NASA MODIS Terra、GIBS、MOD11A2 | 昼夜温度、历史节点与近期统计 |
-| 人口栅格 | WorldPop 2020 | 人口加权温度与高温暴露 |
-| 土地覆盖 | Copernicus、ESA WorldCover | 林灌草、水体和绿色空间指标 |
-| 公园面 | OpenStreetMap | 样区公园邻近属性 |
-| 地名辅助 | GeoNames 及中文行政地名资料 | 中文标注与地名核对 |
-| 在线底图 | Esri、OpenStreetMap | 地理背景与定位参考 |
+| 城市中心与城市形态 | [JRC GHS-UCDB](https://human-settlement.emergency.copernicus.eu/ghs_ucdb_2024.php) | 全国统计单元与城市背景 |
+| 地表温度 | [NASA MODIS Terra](https://modis.gsfc.nasa.gov/)、[NASA GIBS](https://nasa-gibs.github.io/gibs-api-docs/) | 昼夜温度与历史节点 |
+| 人口栅格 | [WorldPop](https://www.worldpop.org/) | 人口加权温度与高温暴露 |
+| 土地覆盖 | [ESA WorldCover](https://esa-worldcover.org/) | 绿色空间指标 |
+| 公园面 | [OpenStreetMap](https://www.openstreetmap.org/) | 样区公园邻近属性 |
+| 地名辅助 | [GeoNames](https://www.geonames.org/) | 中文标注与地名核对 |
+| 在线底图 | [Esri](https://www.arcgis.com/)、[OpenStreetMap](https://www.openstreetmap.org/) | 地理背景与定位 |
 
 完整的数据时相、坐标、单位、处理规则和许可信息见 [DATA.md](DATA.md)。
 
