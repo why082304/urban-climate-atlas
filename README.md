@@ -3,7 +3,7 @@
 > 中国科学院大学《现代地图学》课程实践作品  
 > 中国城市热环境与清凉资源空间公平性 WebGIS
 
-在线地址：`https://你的用户名.github.io/urban-climate-atlas/`  
+在线地址：[https://why082304.github.io/urban-climate-atlas/](https://why082304.github.io/urban-climate-atlas/)  
 作者：`姓名 / 学号 / 单位`
 
 ## 项目概述
